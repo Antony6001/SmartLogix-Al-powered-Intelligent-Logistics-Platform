@@ -1,0 +1,839 @@
+Product Id,Product Name,Category,Sub Category,Weight Kg,Battery Included,Length Cm,Width Cm,Height Cm,Price Inr,Is Fragile,Is Hazmat,Requires Cold Chain,Stock Qty,Avg Rating,Tags,Launch Date
+PRD-00453,Zenith Saree 2024,Apparel,Saree,0.74,FALSE,106.4,61.3,56.6,93078.54,FALSE,FALSE,FALSE,230,3.38,bestseller,04-07-2022
+PRD-00517,Nexon Running Shoes Pro,Apparel,Running Shoes,0.89,FALSE,102.9,115.1,3.5,133860.89,FALSE,FALSE,FALSE,407,3.3,fragile-handle|clearance,27-11-2020
+PRD-00524,Meridian Saree Max,Apparel,Saree,0.79,FALSE,145,50.6,25.1,25610.55,FALSE,FALSE,FALSE,536,2.71,eco|new|fragile-handle,17-06-2022
+PRD-00190,Kaveri Microwave,Home Appliance,Microwave,43.13,TRUE,17.2,87.9,9.9,163381.89,FALSE,FALSE,FALSE,331,4.37,premium|new,15-03-2022
+PRD-00107,Meridian Smartphone Max,Electronics,Smartphone,1.28,FALSE,36.7,65.8,123.6,157038.82,FALSE,FALSE,FALSE,596,2.83,none,10-07-2023
+PRD-00506,Tamira Saree Lite,Apparel,Saree,0.51,FALSE,165,98.5,52.8,130910.39,FALSE,FALSE,FALSE,559,4.94,new,08-05-2021
+PRD-00063,UrbanCraft Headphones 2024,Electronics,Headphones,2.41,FALSE,144.8,75.7,107.5,27962.75,FALSE,FALSE,FALSE,438,2.98,none,19-04-2023
+PRD-00794,Meridian Novel Classic,Books,Novel,1.35,FALSE,48.1,68.4,120.3,104599.98,TRUE,FALSE,FALSE,359,4.17,eco|bestseller,24-10-2023
+PRD-00115,Tamira Air Purifier Pro,Home Appliance,Air Purifier,37.67,FALSE,60.4,79.5,87.9,32818.52,TRUE,FALSE,FALSE,718,2.69,eco,22-12-2022
+PRD-00444,Tamira Saree,Apparel,Saree,1.42,FALSE,80.5,80.5,9.4,29861.59,TRUE,FALSE,FALSE,446,4.61,fragile-handle|eco,02-02-2021
+PRD-00377,Aravind Dry Fruits Lite,Groceries,Dry Fruits,6.04,FALSE,156.2,91.9,65.4,40947.97,FALSE,FALSE,FALSE,546,3.56,none,14-05-2021
+PRD-00395,UrbanCraft Spice Pack Lite,Groceries,Spice Pack,7.23,TRUE,36.4,78.3,14.9,150591.56,FALSE,FALSE,FALSE,869,3.58,premium,09-02-2022
+PRD-00680,Meridian Steel Coil Classic,Industrial,Steel Coil,3882.82,FALSE,17.4,94.6,122.8,112502.53,FALSE,TRUE,FALSE,248,3.11,clearance|premium|bestseller,08-12-2022
+PRD-00458,UrbanCraft Running Shoes,Apparel,Running Shoes,1.47,FALSE,62.9,7.1,77.7,50929.68,FALSE,FALSE,FALSE,0,2.53,bestseller|eco,08-06-2021
+PRD-00665,Kaveri Steel Coil Max,Industrial,Steel Coil,3009.54,FALSE,132.3,25,142.9,146848.92,FALSE,TRUE,FALSE,770,4.63,premium|clearance|bestseller,26-12-2022
+PRD-00336,UrbanCraft Rice Bag Lite,Groceries,Rice Bag,21.78,TRUE,86,18.1,4.2,92991.6,FALSE,FALSE,FALSE,791,3.77,fragile-handle,30-04-2023
+PRD-00741,Nexon Motor Assembly Lite,Industrial,Motor Assembly,3901.35,TRUE,77.3,74.5,85.6,74728.7,FALSE,TRUE,FALSE,699,4.22,none,19-02-2022
+PRD-00352,Nexon Spice Pack 2024,Groceries,Spice Pack,21.07,TRUE,115.2,54.7,65.6,141087.17,FALSE,FALSE,FALSE,845,4.48,none,26-10-2021
+PRD-00391,Vayu Cooking Oil 2024,Groceries,Cooking Oil,22.38,TRUE,149.7,46.1,136.7,23158.92,FALSE,FALSE,FALSE,887,4.76,none,31-10-2022
+PRD-00240,Vayu Recliner 2024,Furniture,Recliner,88.93,FALSE,95.1,67.80000000000001,70.4,173302.33,FALSE,FALSE,FALSE,50,2.6,bestseller,06-11-2021
+PRD-00050,Meridian Laptop Pro,Electronics,Laptop,0.62,TRUE,51.9,90.7,116.7,40359.28,FALSE,FALSE,FALSE,113,4.52,bestseller,24-06-2023
+PRD-00071,Vayu Smartphone Classic,Electronics,Smartphone,2.61,FALSE,112.5,71.8,115.5,2383.95,TRUE,FALSE,FALSE,479,2.9,bestseller|clearance,20-02-2023
+PRD-00162,Kaveri Air Purifier Classic,Home Appliance,Air Purifier,42.17,FALSE,117.6,102.2,27,177266.98,FALSE,FALSE,FALSE,898,3.8,new|premium|clearance,14-01-2023
+PRD-00036,Nexon Laptop Pro,Electronics,Laptop,2.67,FALSE,131.5,43.7,128.8,109807.46,TRUE,FALSE,FALSE,305,2.53,none,20-07-2022
+PRD-00654,Aravind Generator Unit Max,Industrial,Generator Unit,2682.38,FALSE,20.1,112.7,23.9,53480.67,FALSE,TRUE,FALSE,154,4.4,bestseller|clearance|eco,13-04-2023
+PRD-00780,Kaveri Textbook 2024,Books,Textbook,3.6,FALSE,112.4,21.7,123.4,66257.61,FALSE,FALSE,FALSE,180,3.19,eco|bestseller|premium,23-07-2022
+PRD-00635,UrbanCraft Medical Kit 2024,Pharma,Medical Kit,4.74,TRUE,177.6,10.3,31.7,170460.19,FALSE,TRUE,FALSE,641,4.22,bestseller|new,11-10-2021
+PRD-00289,Zenith Bookshelf Classic,Furniture,Bookshelf,31.09,FALSE,20.4,51.3,83.3,68405.29,TRUE,FALSE,FALSE,43,3.27,premium|new,26-04-2022
+PRD-00014,Aravind Smartphone Lite,Electronics,Smartphone,2.99,FALSE,64.5,35.4,142.5,152993.82,TRUE,FALSE,FALSE,360,4.7,clearance,01-01-2023
+PRD-00573,Vayu Medical Kit Classic,Pharma,Medical Kit,0.39,FALSE,57.4,112.1,146.1,16523.6,FALSE,TRUE,TRUE,161,3.89,bestseller|premium,11-04-2021
+PRD-00133,Aravind Vacuum Cleaner Max,Home Appliance,Vacuum Cleaner,30.7,FALSE,93.3,113.2,25.2,153449.58,TRUE,FALSE,FALSE,690,3.32,none,13-08-2021
+PRD-00639,Vayu Generator Unit Pro,Industrial,Generator Unit,740.79,FALSE,48.2,105.1,134.7,39419.41,FALSE,TRUE,FALSE,20,4.01,none,26-08-2022
+PRD-00795,UrbanCraft Novel Classic,Books,Novel,3.18,TRUE,65.8,117.4,67.9,91824.93,FALSE,FALSE,FALSE,43,4.52,none,02-11-2021
+PRD-00825,Nexon Novel Classic,Books,Novel,2.385,FALSE,61.4,62.2,77.1,184667.35,TRUE,FALSE,FALSE,0,4.93,clearance|bestseller|new,13-07-2022
+PRD-00492,Nexon Saree Classic,Apparel,Saree,0.44,FALSE,164.6,35.2,42.8,75153.77,TRUE,FALSE,FALSE,394,3.15,new,09-03-2022
+PRD-00410,UrbanCraft Cooking Oil,Groceries,Cooking Oil,16.39,FALSE,148.6,52.5,71.9,35827.71,FALSE,FALSE,FALSE,566,4.66,new,02-04-2021
+PRD-00465,Nexon Saree,Apparel,Saree,1.03,FALSE,106.4,61.3,56.6,143547.81,FALSE,FALSE,FALSE,823,4.75,new|clearance,23-09-2023
+PRD-00482,Aravind T-Shirt,Apparel,T-Shirt,1.81,FALSE,108.5,63.6,93.7,64289.07,TRUE,FALSE,FALSE,662,4.19,none,15-11-2020
+PRD-00806,Vayu Textbook Max,Books,Textbook,0.77,FALSE,78.6,51.1,136.8,187109.29,FALSE,FALSE,FALSE,524,4.18,fragile-handle|new|bestseller,25-10-2021
+PRD-00204,UrbanCraft Vacuum Cleaner 2024,Home Appliance,Vacuum Cleaner,14.93,FALSE,130.2,94.7,25.5,137071.25,TRUE,FALSE,FALSE,444,2.8,new,03-08-2022
+PRD-00323,Nexon Dry Fruits Max,Groceries,Dry Fruits,24.15,FALSE,146.2,65.9,39.2,28685.67,FALSE,FALSE,FALSE,380,4.71,fragile-handle|bestseller,26-01-2022
+PRD-00678,Vayu Steel Coil,Industrial,Steel Coil,3869.32,FALSE,100.3,29.2,29.6,151377.82,TRUE,TRUE,FALSE,386,4.92,eco|fragile-handle,27-01-2021
+PRD-00510,Zenith T-Shirt 2024,Apparel,T-Shirt,1.42,FALSE,113.3,83,29,166655.44,FALSE,FALSE,FALSE,866,4.62,fragile-handle,22-03-2023
+PRD-00461,Meridian Running Shoes Classic,Apparel,Running Shoes,0.62,TRUE,155.9,49.5,34.1,151493.18,FALSE,FALSE,FALSE,830,4.63,premium|fragile-handle,07-11-2021
+PRD-00311,Kaveri Office Chair Max,Furniture,Office Chair,109.32,TRUE,133.3,15.1,32.4,3104.7,FALSE,FALSE,FALSE,361,4.08,eco|bestseller,16-04-2022
+PRD-00475,Vayu Running Shoes,Apparel,Running Shoes,0.79,FALSE,40.3,116.3,46.2,172354.84,FALSE,FALSE,FALSE,464,3.77,none,03-10-2020
+PRD-00139,Aravind Microwave 2024,Home Appliance,Microwave,11.74,FALSE,156.7,65.2,137.6,74495.47,FALSE,FALSE,FALSE,507,4.75,fragile-handle,15-03-2023
+PRD-00111,UrbanCraft Headphones,Electronics,Headphones,2.54,FALSE,121.1,80.8,137.1,125986.09,FALSE,FALSE,FALSE,439,4.73,clearance|new|bestseller,12-10-2020
+PRD-00243,Zenith Bookshelf Lite,Furniture,Bookshelf,51.69,TRUE,8,111.9,31.4,183806.92,TRUE,FALSE,FALSE,308,3.27,fragile-handle|premium,27-08-2022
+PRD-00087,Aravind Smartwatch 2024,Electronics,Smartwatch,0.56,FALSE,74.3,19.7,26.6,4030.25,TRUE,FALSE,FALSE,819,4.02,bestseller,13-12-2021
+PRD-00605,Zenith Medical Kit Pro,Pharma,Medical Kit,2.44,FALSE,153,24.6,99,116281.08,TRUE,TRUE,TRUE,78,2.66,clearance|premium|eco,23-12-2022
+PRD-00191,Tamira Microwave Lite,Home Appliance,Microwave,38.57,TRUE,59.7,57.3,96.5,96462.41,TRUE,FALSE,FALSE,203,2.94,none,16-09-2023
+PRD-00708,Aravind Steel Coil Classic,Industrial,Steel Coil,3386.28,FALSE,91.8,23.5,23.1,53763.81,FALSE,TRUE,FALSE,739,2.96,bestseller,15-04-2022
+PRD-00130,Nexon Air Purifier 2024,Home Appliance,Air Purifier,40.72,FALSE,169.7,94.9,41.3,79016.16,TRUE,FALSE,FALSE,580,4.54,eco|clearance,21-02-2021
+PRD-00077,Aravind Tablet Max,Electronics,Tablet,0.35,TRUE,25.6,20.6,43.5,48019.66,TRUE,FALSE,FALSE,746,4.03,premium|bestseller|fragile-handle,02-11-2023
+PRD-00830,Tamira Comic Set Classic,Books,Comic Set,0.8,TRUE,114.5,55.3,82.1,162880.94,FALSE,FALSE,FALSE,743,3.75,fragile-handle|premium,05-03-2021
+PRD-00145,Vayu Mixer Grinder Classic,Home Appliance,Mixer Grinder,5.03,FALSE,19.2,29.1,37,104030.86,FALSE,FALSE,FALSE,373,4.78,clearance|bestseller,04-10-2020
+PRD-00449,Meridian T-Shirt Pro,Apparel,T-Shirt,0.93,FALSE,109.8,11,98.3,157401.41,TRUE,FALSE,FALSE,552,3.77,fragile-handle|premium|bestseller,27-10-2021
+PRD-00230,Nexon Bookshelf Classic,Furniture,Bookshelf,39.22,TRUE,162.4,44.2,55.6,137773.18,FALSE,FALSE,FALSE,861,3.51,bestseller|clearance|new,20-06-2023
+PRD-00221,Vayu Bookshelf Max,Furniture,Bookshelf,41.03,FALSE,61.1,66.3,44.8,64170.6,TRUE,FALSE,FALSE,568,3,fragile-handle,13-03-2023
+PRD-00329,Meridian Rice Bag 2024,Groceries,Rice Bag,5.85,TRUE,122.3,73.2,97.6,74362.53,FALSE,FALSE,FALSE,125,4.52,new,13-03-2021
+PRD-00445,Kaveri T-Shirt 2024,Apparel,T-Shirt,1.13,TRUE,30.1,30.1,137,62499.22,FALSE,FALSE,FALSE,51,3.98,none,24-12-2020
+PRD-00641,Vayu Steel Coil Classic,Industrial,Steel Coil,3448.7,FALSE,159.4,43.8,147.7,164523.41,TRUE,TRUE,FALSE,110,4.8,premium|clearance,15-03-2022
+PRD-00396,Zenith Cooking Oil 2024,Groceries,Cooking Oil,3.2,TRUE,114.9,14.7,134.6,159641.88,TRUE,FALSE,FALSE,222,3.25,fragile-handle|premium|new,23-10-2020
+PRD-00718,Zenith Steel Coil Classic,Industrial,Steel Coil,1158.57,FALSE,43,51.4,63,21535.19,FALSE,TRUE,FALSE,256,2.68,none,18-10-2021
+PRD-00725,UrbanCraft Steel Coil,Industrial,Steel Coil,4217.22,FALSE,89.7,62.1,141.4,174475.62,TRUE,TRUE,FALSE,267,4.23,bestseller|eco|clearance,01-11-2020
+PRD-00614,Kaveri Insulin Pack Lite,Pharma,Insulin Pack,1.3,TRUE,15.6,77.2,36.3,61457.52,FALSE,TRUE,FALSE,0,2.58,none,11-02-2023
+PRD-00568,Aravind Medical Kit 2024,Pharma,Medical Kit,0.95,TRUE,74.8,82.9,144,15159.05,TRUE,TRUE,FALSE,180,3.02,eco,04-09-2022
+PRD-00582,Aravind Medical Kit Max,Pharma,Medical Kit,2.19,FALSE,98.2,22.6,5.9,30264.25,FALSE,TRUE,FALSE,748,3.45,new|premium|eco,14-02-2023
+PRD-00633,Meridian Vaccine Box Pro,Pharma,Vaccine Box,0.2,FALSE,90.1,43.4,76.2,62478.19,TRUE,TRUE,TRUE,217,3.2,clearance,23-11-2022
+PRD-00732,UrbanCraft Steel Coil Pro,Industrial,Steel Coil,2718.15,FALSE,174.7,17.1,116.9,169722.52,TRUE,TRUE,FALSE,529,3.95,none,15-01-2023
+PRD-00020,Zenith Laptop,Electronics,Laptop,2.38,FALSE,130.4,12.4,70.6,145988.22,FALSE,FALSE,FALSE,596,4.99,premium,28-11-2021
+PRD-00757,Nexon Textbook Classic,Books,Textbook,4,FALSE,177.7,59.8,25.8,75848.79,TRUE,FALSE,FALSE,883,3.4,clearance|bestseller|premium,08-03-2022
+PRD-00091,Aravind Laptop,Electronics,Laptop,1.98,FALSE,48,94.1,103,124148.79,TRUE,FALSE,FALSE,85,3.86,none,14-07-2023
+PRD-00079,Nexon Headphones Pro,Electronics,Headphones,1.75,FALSE,39.4,45.2,10.2,86624.53,FALSE,FALSE,FALSE,796,4.41,eco,11-07-2023
+PRD-00228,Vayu Bookshelf Pro,Furniture,Bookshelf,12.06,FALSE,174.2,58.5,88.1,152939.42,TRUE,FALSE,FALSE,478,3.97,none,18-06-2022
+PRD-00165,Kaveri Microwave,Home Appliance,Microwave,22.64,TRUE,70.5,113.6,90.1,7204.9,TRUE,FALSE,FALSE,402,4.97,new|premium,14-10-2021
+PRD-00702,Tamira Motor Assembly,Industrial,Motor Assembly,3104.54,FALSE,150,57.4,33.4,28263.47,TRUE,TRUE,FALSE,158,4.77,fragile-handle|premium|bestseller,29-01-2023
+PRD-00060,Nexon Smartphone Classic,Electronics,Smartphone,1.84,FALSE,15.2,61.4,126.4,128881.46,FALSE,FALSE,FALSE,18,3.89,eco,12-08-2023
+PRD-00272,Nexon Study Table Lite,Furniture,Study Table,95.11,FALSE,128.1,36.2,120.7,10855.34,TRUE,FALSE,FALSE,879,4.87,none,14-12-2020
+PRD-00734,UrbanCraft Motor Assembly Max,Industrial,Motor Assembly,643.06,FALSE,125.6,88.9,108,91495.43,FALSE,TRUE,FALSE,874,3.31,bestseller,19-06-2023
+PRD-00279,Aravind Office Chair,Furniture,Office Chair,106.03,TRUE,84.1,56,69.9,6531.24,FALSE,FALSE,FALSE,113,4.17,premium|new|bestseller,05-04-2021
+PRD-00805,Meridian Comic Set Pro,Books,Comic Set,1.34,FALSE,112.5,39.8,93.8,125133.02,FALSE,FALSE,FALSE,719,4.4,clearance|eco,26-07-2023
+PRD-00615,Nexon Medical Kit Classic,Pharma,Medical Kit,3.3,TRUE,163.2,71.3,117.9,44950.79,TRUE,TRUE,TRUE,154,3.19,bestseller,23-07-2021
+PRD-00695,Zenith Steel Coil Classic,Industrial,Steel Coil,3006.67,FALSE,96.69999999999999,52.7,99.85,131927.74,FALSE,TRUE,FALSE,427,3.95,fragile-handle|new,20-05-2022
+PRD-00212,Kaveri Bookshelf 2024,Furniture,Bookshelf,92.07,TRUE,118.6,44.5,86.2,15494.77,FALSE,FALSE,FALSE,217,3.79,eco|fragile-handle|premium,09-08-2021
+PRD-00349,Kaveri Cooking Oil Pro,Groceries,Cooking Oil,4.14,FALSE,126.9,37,94.9,116796.42,TRUE,FALSE,FALSE,71,2.82,eco|new,13-09-2021
+PRD-00758,Tamira Textbook Classic,Books,Textbook,0.99,FALSE,13.8,31.9,40.7,118461.62,FALSE,FALSE,FALSE,582,2.8,premium|new|clearance,18-05-2022
+PRD-00523,Vayu Saree Pro,Apparel,Saree,1.91,FALSE,34.9,7.9,28.5,28627.92,TRUE,FALSE,FALSE,540,3.14,fragile-handle|clearance|premium,13-10-2022
+PRD-00021,Vayu Tablet 2024,Electronics,Tablet,1.41,TRUE,18.9,75.1,11.9,156779.64,TRUE,FALSE,FALSE,881,3.89,bestseller,21-03-2021
+PRD-00469,Vayu Jacket Max,Apparel,Jacket,0.56,FALSE,158.4,56.4,94,54959.82,TRUE,FALSE,FALSE,254,3.1,new|premium|bestseller,29-05-2022
+PRD-00770,Tamira Comic Set Pro,Books,Comic Set,3.48,FALSE,88.4,8.8,51.3,94766.34,FALSE,FALSE,FALSE,205,2.52,eco|clearance,30-10-2023
+PRD-00429,Aravind Running Shoes Lite,Apparel,Running Shoes,1.42,FALSE,178.1,45.1,9.4,142894.71,FALSE,FALSE,FALSE,597,4.32,eco|clearance|fragile-handle,03-04-2022
+PRD-00637,Kaveri Medical Kit,Pharma,Medical Kit,4.86,FALSE,116.1,85,101.2,52104.19,FALSE,TRUE,TRUE,55,3.27,bestseller|fragile-handle|premium,24-08-2023
+PRD-00664,Vayu Steel Coil Pro,Industrial,Steel Coil,839.37,FALSE,174.2,21.9,116.7,32632.18,TRUE,TRUE,FALSE,247,4.51,clearance|premium|new,05-02-2021
+PRD-00488,Zenith Jacket Max,Apparel,Jacket,0.81,FALSE,33.5,32,11.1,130758.36,TRUE,FALSE,FALSE,91,2.53,eco,27-11-2023
+PRD-00779,Meridian Textbook Lite,Books,Textbook,1.24,FALSE,42,114.3,25.5,84788.2,FALSE,FALSE,FALSE,0,4.21,clearance,09-05-2021
+PRD-00409,Zenith Rice Bag 2024,Groceries,Rice Bag,7.78,TRUE,82.6,88.5,10.4,149720.6,FALSE,FALSE,FALSE,662,3.93,clearance|premium|new,02-09-2021
+PRD-00394,Kaveri Cooking Oil Classic,Groceries,Cooking Oil,3.08,TRUE,44.9,84,89.4,4169.02,TRUE,FALSE,FALSE,872,2.8,none,09-07-2022
+PRD-00103,UrbanCraft Headphones Classic,Electronics,Headphones,2.65,FALSE,56.8,25.1,122.1,104865.81,FALSE,FALSE,FALSE,220,3.83,premium,16-03-2021
+PRD-00173,Tamira Mixer Grinder Max,Home Appliance,Mixer Grinder,20.31,FALSE,168,40.1,46.2,87732.04,TRUE,FALSE,FALSE,553,3.26,bestseller,30-05-2023
+PRD-00766,Tamira Textbook,Books,Textbook,2.87,TRUE,127.8,98.9,22.4,124697.31,TRUE,FALSE,FALSE,237,3.53,premium,13-01-2023
+PRD-00824,Kaveri Comic Set Pro,Books,Comic Set,0.81,FALSE,118.2,60.7,82.1,105947.43,TRUE,FALSE,FALSE,0,4.93,none,06-05-2022
+PRD-00519,Meridian T-Shirt 2024,Apparel,T-Shirt,1.15,FALSE,81.7,106.8,86.9,182325.31,FALSE,FALSE,FALSE,17,3.72,none,01-12-2023
+PRD-00464,Nexon Jacket Lite,Apparel,Jacket,0.53,FALSE,96.2,28.1,23.4,83025.5,FALSE,FALSE,FALSE,753,3.41,premium,11-07-2022
+PRD-00669,Vayu Motor Assembly Classic,Industrial,Motor Assembly,1231.85,FALSE,162.4,36.1,40.3,182755.9,TRUE,TRUE,FALSE,609,2.58,fragile-handle,13-06-2022
+PRD-00816,Zenith Comic Set,Books,Comic Set,0.86,FALSE,132.1,65.8,104.7,97297.9,FALSE,FALSE,FALSE,794,4.96,premium|fragile-handle,09-04-2021
+PRD-00419,Nexon Running Shoes Max,Apparel,Running Shoes,1.49,FALSE,161.5,26.6,49.5,104333.99,TRUE,FALSE,FALSE,556,4.01,none,18-07-2021
+PRD-00809,Meridian Comic Set Pro,Books,Comic Set,0.8,TRUE,124.6,7.8,109.7,148340.57,FALSE,FALSE,FALSE,650,3.86,clearance|bestseller|new,23-12-2020
+PRD-00504,Aravind Jacket 2024,Apparel,Jacket,0.35,FALSE,45.9,28.2,94.2,174617.51,FALSE,FALSE,FALSE,250,3.8,bestseller|new|fragile-handle,22-02-2022
+PRD-00470,Meridian T-Shirt Max,Apparel,T-Shirt,1.65,TRUE,12.4,87.4,34.6,145071.68,FALSE,FALSE,FALSE,822,2.76,bestseller,09-08-2023
+PRD-00039,Meridian Headphones Lite,Electronics,Headphones,1,FALSE,86,34.9,99,18618.62,FALSE,FALSE,FALSE,66,4.38,eco|clearance,30-03-2021
+PRD-00270,Tamira Bookshelf Pro,Furniture,Bookshelf,89.68,TRUE,91.8,6,72.7,79323.17,TRUE,FALSE,FALSE,187,3.06,fragile-handle|premium,11-10-2021
+PRD-00113,UrbanCraft Microwave Lite,Home Appliance,Microwave,22.31,FALSE,120.4,110.6,16.5,54718.95,TRUE,FALSE,FALSE,545,4.85,clearance|new,23-06-2022
+PRD-00455,Tamira Saree,Apparel,Saree,0.26,FALSE,106.4,52.3,20.5,111503.47,TRUE,FALSE,FALSE,622,4.34,new|bestseller,09-06-2021
+PRD-00400,Kaveri Rice Bag,Groceries,Rice Bag,9.96,TRUE,95.4,15.5,50.4,140063.44,FALSE,FALSE,FALSE,397,3.34,clearance,01-11-2022
+PRD-00189,Nexon Air Purifier Pro,Home Appliance,Air Purifier,16.45,TRUE,17.3,115.1,108.9,87091.5,TRUE,FALSE,FALSE,104,3.13,none,15-11-2020
+PRD-00777,Vayu Textbook Lite,Books,Textbook,1.9,FALSE,72.3,113.1,7.3,90116.17,FALSE,FALSE,FALSE,266,3.76,none,14-04-2022
+PRD-00546,Zenith Vaccine Box Pro,Pharma,Vaccine Box,1.01,FALSE,178.7,27.6,132.2,161825.32,FALSE,TRUE,TRUE,575,3.27,eco|clearance|bestseller,22-05-2021
+PRD-00819,UrbanCraft Textbook Classic,Books,Textbook,1.58,FALSE,118.5,103.8,32.1,176735.16,FALSE,FALSE,FALSE,688,4.62,premium,08-05-2021
+PRD-00586,UrbanCraft Medical Kit Pro,Pharma,Medical Kit,4.56,FALSE,158.3,116.2,20.4,120412.65,TRUE,TRUE,TRUE,45,3.61,clearance|fragile-handle,24-02-2021
+PRD-00683,Nexon Steel Coil Max,Industrial,Steel Coil,3006.67,FALSE,96.69999999999999,52.7,99.85,176263.96,FALSE,TRUE,FALSE,728,4.2,clearance,02-04-2023
+PRD-00120,Aravind Microwave Classic,Home Appliance,Microwave,40.01,FALSE,55.3,110.5,113.3,60126.45,TRUE,FALSE,FALSE,105,2.52,bestseller,14-12-2020
+PRD-00781,UrbanCraft Comic Set Max,Books,Comic Set,1.06,TRUE,38.4,75,132.4,90097.75,TRUE,FALSE,FALSE,822,2.58,fragile-handle,03-10-2020
+PRD-00508,Aravind Jacket 2024,Apparel,Jacket,0.29,TRUE,76.8,70.2,16.1,111510.27,FALSE,FALSE,FALSE,139,3.42,bestseller,30-09-2023
+PRD-00590,Tamira Insulin Pack Pro,Pharma,Insulin Pack,0.79,FALSE,172.2,76.5,77.6,26972.46,FALSE,TRUE,TRUE,660,3.53,eco|clearance,21-12-2020
+PRD-00687,Kaveri Generator Unit Max,Industrial,Generator Unit,4405.92,TRUE,61.5,73.1,62.8,111611.32,FALSE,TRUE,FALSE,756,3.4,new|clearance|fragile-handle,20-03-2021
+PRD-00835,Aravind Novel,Books,Novel,3,FALSE,61.4,27.5,149.4,45830.4,TRUE,FALSE,FALSE,403,4.58,premium|eco,30-09-2022
+PRD-00440,Zenith Saree Classic,Apparel,Saree,1.48,TRUE,132.6,63.9,131.8,86691.47,FALSE,FALSE,FALSE,7,3.82,bestseller|eco|clearance,01-12-2020
+PRD-00651,Zenith Motor Assembly,Industrial,Motor Assembly,2477.87,FALSE,106,67.5,81.6,176963.25,FALSE,TRUE,FALSE,430,4.84,clearance|eco,16-07-2022
+PRD-00054,UrbanCraft Laptop Classic,Electronics,Laptop,2.18,FALSE,60.2,7.1,85.4,50487.92,FALSE,FALSE,FALSE,548,3.93,eco|fragile-handle|bestseller,15-09-2021
+PRD-00099,Nexon Laptop 2024,Electronics,Laptop,1.92,FALSE,160.3,109.6,21.8,102218.1,TRUE,FALSE,FALSE,544,3.26,clearance,06-02-2023
+PRD-00427,Kaveri T-Shirt Pro,Apparel,T-Shirt,1.59,FALSE,90.8,53.5,107.3,125097.75,FALSE,FALSE,FALSE,0,3.77,none,11-05-2023
+PRD-00284,Kaveri Study Table,Furniture,Study Table,54.99,FALSE,93.9,96.4,146.2,55739.34,TRUE,FALSE,FALSE,736,2.64,new|fragile-handle|premium,19-02-2021
+PRD-00009,Zenith Tablet Classic,Electronics,Tablet,0.36,FALSE,174.6,54,24.9,86996.63,TRUE,FALSE,FALSE,658,3.93,none,21-02-2021
+PRD-00018,Tamira Smartphone,Electronics,Smartphone,2.53,FALSE,104.9,118.7,12.9,87959.14,FALSE,FALSE,FALSE,315,2.75,none,03-04-2022
+PRD-00833,Aravind Textbook Pro,Books,Textbook,3.02,FALSE,139.9,39.1,99.9,188066.56,TRUE,FALSE,FALSE,517,3.8,eco,05-05-2022
+PRD-00838,Meridian Textbook Max,Books,Textbook,0.78,FALSE,32.4,69.6,94.7,175001.39,FALSE,FALSE,FALSE,365,3.47,none,27-03-2022
+PRD-00388,Meridian Spice Pack Pro,Groceries,Spice Pack,14.96,TRUE,61.7,85.7,28.5,135614.03,FALSE,FALSE,FALSE,97,3.24,bestseller|premium,12-04-2021
+PRD-00657,UrbanCraft Motor Assembly Classic,Industrial,Motor Assembly,2593.22,FALSE,106,67.5,81.6,116033.76,FALSE,TRUE,FALSE,241,3.12,none,03-09-2022
+PRD-00003,Meridian Headphones Classic,Electronics,Headphones,2.09,FALSE,134.4,7.2,83.1,63227.1,TRUE,FALSE,FALSE,643,4.28,new,08-03-2022
+PRD-00387,Aravind Spice Pack 2024,Groceries,Spice Pack,22.43,TRUE,140.1,49.2,81.3,147813.83,FALSE,FALSE,FALSE,320,4.66,bestseller|eco,12-05-2023
+PRD-00739,Vayu Steel Coil Pro,Industrial,Steel Coil,1385.46,TRUE,159.6,53.9,104.4,1859.3,FALSE,TRUE,FALSE,781,2.8,eco|bestseller|premium,30-08-2022
+PRD-00724,Tamira Motor Assembly Max,Industrial,Motor Assembly,3102.97,FALSE,8,25.2,71.3,166795.35,TRUE,TRUE,FALSE,448,3.46,new|clearance,21-10-2023
+PRD-00553,Meridian Medical Kit Pro,Pharma,Medical Kit,3.32,FALSE,147,39.2,26.5,116610.59,TRUE,TRUE,TRUE,593,4.47,bestseller|clearance|fragile-handle,12-06-2021
+PRD-00594,Tamira Insulin Pack,Pharma,Insulin Pack,3.15,FALSE,109.7,27.5,81.6,135974.03,FALSE,TRUE,FALSE,697,4.05,eco|premium,15-07-2021
+PRD-00701,Vayu Motor Assembly Pro,Industrial,Motor Assembly,726.36,TRUE,102.8,92.9,117.8,13848.44,TRUE,TRUE,FALSE,109,3.28,none,14-08-2023
+PRD-00052,Zenith Smartphone Pro,Electronics,Smartphone,1.81,FALSE,54.7,78.6,17.1,64766.59,TRUE,FALSE,FALSE,441,3.78,fragile-handle|clearance|bestseller,26-08-2021
+PRD-00138,UrbanCraft Mixer Grinder Classic,Home Appliance,Mixer Grinder,16.03,FALSE,150.7,78.2,9.6,71580.74,FALSE,FALSE,FALSE,143,3.41,none,26-09-2020
+PRD-00123,Kaveri Mixer Grinder Lite,Home Appliance,Mixer Grinder,19.08,TRUE,150.2,40.2,13.9,27405.53,TRUE,FALSE,FALSE,722,3.8,bestseller|fragile-handle|clearance,01-03-2022
+PRD-00607,Nexon Vaccine Box Pro,Pharma,Vaccine Box,4.73,FALSE,90.1,56.7,38.5,173559.66,TRUE,TRUE,FALSE,727,3.08,fragile-handle|clearance,08-09-2021
+PRD-00515,UrbanCraft Saree Max,Apparel,Saree,0.52,FALSE,44.5,99,56.6,186935.79,FALSE,FALSE,FALSE,566,3.7,fragile-handle|bestseller,04-08-2022
+PRD-00371,Meridian Cooking Oil,Groceries,Cooking Oil,13.29,TRUE,16.4,34.7,118.3,133063.75,FALSE,FALSE,FALSE,188,3.31,bestseller,12-07-2022
+PRD-00390,Nexon Spice Pack Lite,Groceries,Spice Pack,11.93,TRUE,113.5,37.1,108.5,67573.09,TRUE,FALSE,FALSE,226,3.17,bestseller|fragile-handle,16-10-2022
+PRD-00685,UrbanCraft Motor Assembly Lite,Industrial,Motor Assembly,3021.2,FALSE,157.5,90.1,107.3,134816.5,FALSE,TRUE,FALSE,647,2.86,none,07-09-2021
+PRD-00673,Vayu Steel Coil Pro,Industrial,Steel Coil,3550.95,FALSE,123.8,61.6,90.5,66829.5,TRUE,TRUE,FALSE,845,4.35,bestseller,15-03-2023
+PRD-00659,Kaveri Generator Unit Max,Industrial,Generator Unit,326.44,FALSE,116.4,105.6,143.5,185101.28,FALSE,TRUE,FALSE,232,4.75,fragile-handle,20-07-2021
+PRD-00559,Kaveri Insulin Pack Classic,Pharma,Insulin Pack,1.5,TRUE,86.7,70.5,142.4,638.72,TRUE,TRUE,TRUE,361,4.91,none,21-12-2022
+PRD-00326,Nexon Dry Fruits Pro,Groceries,Dry Fruits,6.67,TRUE,7.8,52,62,118536.23,TRUE,FALSE,FALSE,451,2.53,fragile-handle|bestseller|premium,06-11-2020
+PRD-00747,Tamira Comic Set Max,Books,Comic Set,1.53,FALSE,157.9,96.1,109,133652.42,FALSE,FALSE,FALSE,543,3.93,none,10-08-2022
+PRD-00421,Tamira Saree Pro,Apparel,Saree,1.05,FALSE,75.3,44.8,33.4,65359.91,FALSE,FALSE,FALSE,52,2.76,clearance,15-07-2021
+PRD-00411,Vayu Dry Fruits Classic,Groceries,Dry Fruits,15.54,TRUE,6.2,37.3,48,143606.8,TRUE,FALSE,FALSE,860,2.84,premium,13-02-2022
+PRD-00305,Nexon Recliner Pro,Furniture,Recliner,88.93,FALSE,95.1,67.80000000000001,70.4,46055.4,FALSE,FALSE,FALSE,764,4.56,fragile-handle|premium,12-12-2020
+PRD-00490,Kaveri Running Shoes Classic,Apparel,Running Shoes,0.47,FALSE,159.7,60.2,17.4,38643.5,FALSE,FALSE,FALSE,124,2.99,none,05-09-2021
+PRD-00210,Zenith Recliner Max,Furniture,Recliner,55.65,FALSE,114,17.4,39.9,10761.65,TRUE,FALSE,FALSE,285,4.73,fragile-handle,17-02-2022
+PRD-00417,Nexon T-Shirt Max,Apparel,T-Shirt,0.65,FALSE,146,26.8,92.6,152233.84,TRUE,FALSE,FALSE,260,2.95,eco|premium,24-04-2023
+PRD-00783,Nexon Textbook Pro,Books,Textbook,2.27,FALSE,151.1,67.7,128.6,85931.41,TRUE,FALSE,FALSE,587,4.5,clearance,30-09-2020
+PRD-00592,Nexon Insulin Pack,Pharma,Insulin Pack,3.64,FALSE,29.8,26.6,58.8,147910.78,TRUE,TRUE,FALSE,196,4.51,bestseller|fragile-handle|clearance,21-12-2021
+PRD-00290,Vayu Office Chair Max,Furniture,Office Chair,76.45,TRUE,90.4,74.3,138.3,118999.29,FALSE,FALSE,FALSE,613,4.02,clearance|new,31-07-2022
+PRD-00373,Tamira Rice Bag Max,Groceries,Rice Bag,7.67,TRUE,59.8,112.3,25.8,150471.82,FALSE,FALSE,FALSE,315,2.82,new,29-04-2022
+PRD-00008,UrbanCraft Smartwatch Classic,Electronics,Smartwatch,0.58,TRUE,52.4,54.2,29.7,78978.72,TRUE,FALSE,FALSE,609,5,none,11-06-2022
+PRD-00746,Aravind Textbook Lite,Books,Textbook,0.83,FALSE,25.9,80,17.1,64361.73,TRUE,FALSE,FALSE,86,3.55,fragile-handle|premium|eco,06-09-2022
+PRD-00380,Aravind Rice Bag Max,Groceries,Rice Bag,10.98,TRUE,59.5,104,11,138092.97,FALSE,FALSE,FALSE,644,2.55,fragile-handle|new,21-05-2022
+PRD-00672,Kaveri Generator Unit Classic,Industrial,Generator Unit,431.71,TRUE,139,29.7,29.1,123765.82,TRUE,TRUE,FALSE,813,2.73,none,31-10-2022
+PRD-00397,Kaveri Spice Pack Classic,Groceries,Spice Pack,15.85,FALSE,155.5,49,142.5,188212.3,TRUE,FALSE,FALSE,231,4.82,none,12-09-2022
+PRD-00404,Kaveri Cooking Oil Lite,Groceries,Cooking Oil,1.06,TRUE,165.2,103.8,59.1,124690.09,FALSE,FALSE,FALSE,263,3.1,bestseller|premium|new,08-09-2023
+PRD-00535,Kaveri Running Shoes Lite,Apparel,Running Shoes,0.81,FALSE,132.5,99.4,142.8,28997.73,TRUE,FALSE,FALSE,616,4.33,eco,21-04-2021
+PRD-00175,Zenith Mixer Grinder 2024,Home Appliance,Mixer Grinder,23.79,FALSE,88.7,66.3,31.3,105147.96,FALSE,FALSE,FALSE,558,4.9,eco,08-09-2021
+PRD-00258,Aravind Study Table Lite,Furniture,Study Table,12.19,FALSE,57,31,40.6,82683.79,FALSE,FALSE,FALSE,208,3.97,new,12-01-2023
+PRD-00073,UrbanCraft Smartwatch Classic,Electronics,Smartwatch,0.48,TRUE,42,36.3,15.8,156160.25,TRUE,FALSE,FALSE,788,4.61,fragile-handle,26-10-2022
+PRD-00513,UrbanCraft T-Shirt Pro,Apparel,T-Shirt,0.46,FALSE,64.7,42.1,93.6,4454.89,FALSE,FALSE,FALSE,584,3.44,bestseller|premium,01-10-2022
+PRD-00709,Aravind Motor Assembly Classic,Industrial,Motor Assembly,1412.39,TRUE,85.9,61.2,81.6,125193.89,FALSE,TRUE,FALSE,42,3.91,none,14-03-2022
+PRD-00525,Zenith Jacket Max,Apparel,Jacket,0.69,FALSE,34.8,74.4,11.4,136314.35,FALSE,FALSE,FALSE,838,2.98,premium|new|fragile-handle,20-03-2022
+PRD-00760,Vayu Textbook Pro,Books,Textbook,2.52,FALSE,173.9,103.1,66.4,186249.84,FALSE,FALSE,FALSE,786,3.63,none,07-12-2021
+PRD-00808,Zenith Comic Set Pro,Books,Comic Set,3.49,FALSE,60.6,78.2,2.6,105799.79,FALSE,FALSE,FALSE,850,4.6,new|bestseller|eco,27-04-2021
+PRD-00684,Aravind Motor Assembly,Industrial,Motor Assembly,877.53,FALSE,57.7,77.9,139.1,144863.45,FALSE,TRUE,FALSE,755,4.15,premium|fragile-handle|bestseller,09-12-2020
+PRD-00245,UrbanCraft Office Chair,Furniture,Office Chair,93.32,FALSE,73.4,74.6,84,158779.28,TRUE,FALSE,FALSE,467,3.43,new|eco,31-01-2023
+PRD-00426,Zenith Saree,Apparel,Saree,1.01,TRUE,170.4,100.9,92.2,17203.92,TRUE,FALSE,FALSE,753,3.71,eco|new|fragile-handle,03-03-2022
+PRD-00167,Aravind Vacuum Cleaner Max,Home Appliance,Vacuum Cleaner,26.47,FALSE,157.3,49.6,37.4,106328.03,TRUE,FALSE,FALSE,858,3.99,none,16-03-2023
+PRD-00016,UrbanCraft Laptop Max,Electronics,Laptop,2.5,TRUE,100.4,38.6,142.3,83021.17,TRUE,FALSE,FALSE,62,4.42,none,18-11-2020
+PRD-00831,UrbanCraft Textbook 2024,Books,Textbook,1.73,FALSE,96.9,52.5,15.4,86202.72,FALSE,FALSE,FALSE,53,4.35,premium,05-10-2023
+PRD-00666,Zenith Steel Coil Classic,Industrial,Steel Coil,1441.8,FALSE,131.2,19.2,67.5,18111.9,FALSE,TRUE,FALSE,135,4.02,fragile-handle,29-07-2023
+PRD-00433,UrbanCraft Jacket 2024,Apparel,Jacket,0.57,TRUE,136.9,101.2,101.5,49556.42,FALSE,FALSE,FALSE,138,3.77,eco,22-10-2020
+PRD-00466,Tamira Saree Max,Apparel,Saree,1.03,FALSE,106.4,61.3,56.6,181867.03,FALSE,FALSE,FALSE,58,3.99,bestseller,17-11-2020
+PRD-00028,Vayu Laptop Lite,Electronics,Laptop,0.59,FALSE,172.2,16.1,135.8,150012.06,TRUE,FALSE,FALSE,450,4.17,new|bestseller|premium,12-11-2021
+PRD-00689,Aravind Motor Assembly,Industrial,Motor Assembly,2490.21,FALSE,104.3,99.5,48.1,185597.48,FALSE,TRUE,FALSE,107,3.95,clearance,23-09-2020
+PRD-00730,Nexon Generator Unit,Industrial,Generator Unit,920.71,TRUE,22.1,107,105.5,22141.34,TRUE,TRUE,FALSE,279,4.51,new|bestseller|eco,16-02-2021
+PRD-00202,Vayu Air Purifier Classic,Home Appliance,Air Purifier,26.93,FALSE,171.6,98,55,177352.53,FALSE,FALSE,FALSE,184,2.74,premium|bestseller|clearance,27-01-2021
+PRD-00317,UrbanCraft Spice Pack 2024,Groceries,Spice Pack,7.71,FALSE,164.6,93.2,75.5,58293.51,TRUE,FALSE,FALSE,859,3.79,fragile-handle|bestseller|clearance,06-03-2022
+PRD-00534,Tamira Running Shoes 2024,Apparel,Running Shoes,0.52,TRUE,111.8,46.5,44.7,106557.25,TRUE,FALSE,FALSE,0,4.03,premium|new,13-07-2022
+PRD-00156,Aravind Air Purifier Pro,Home Appliance,Air Purifier,18.95,FALSE,146.4,93.3,10.2,144365.19,TRUE,FALSE,FALSE,804,4.1,new|clearance,09-07-2021
+PRD-00033,Zenith Laptop,Electronics,Laptop,0.43,FALSE,76,73.4,78.8,179832.26,TRUE,FALSE,FALSE,549,4.31,none,29-04-2021
+PRD-00613,Kaveri Insulin Pack,Pharma,Insulin Pack,0.35,FALSE,74.19999999999999,54.55,79.35,134762.82,TRUE,TRUE,FALSE,892,4.26,bestseller,22-10-2020
+PRD-00042,Tamira Smartwatch 2024,Electronics,Smartwatch,2.84,FALSE,90.6,20.4,86.1,112197.48,TRUE,FALSE,FALSE,474,4.66,fragile-handle,06-03-2022
+PRD-00727,UrbanCraft Generator Unit Max,Industrial,Generator Unit,1570.62,TRUE,45.6,65.6,139.7,132417.8,FALSE,TRUE,FALSE,431,3.95,clearance,03-05-2023
+PRD-00828,UrbanCraft Comic Set Max,Books,Comic Set,3.14,TRUE,7.6,80.1,118.5,112522.14,FALSE,FALSE,FALSE,186,3.29,new,07-08-2022
+PRD-00081,Aravind Smartphone Pro,Electronics,Smartphone,1.15,TRUE,63.6,44.7,18.5,36821.47,TRUE,FALSE,FALSE,352,3.33,new,20-04-2022
+PRD-00505,Aravind T-Shirt Pro,Apparel,T-Shirt,1.12,FALSE,81.7,48.6,92.6,184181.15,FALSE,FALSE,FALSE,766,2.97,fragile-handle|premium,08-06-2023
+PRD-00642,Meridian Generator Unit Max,Industrial,Generator Unit,1106.33,FALSE,79.7,47.9,98.1,173139.91,FALSE,TRUE,FALSE,599,4.59,new,31-07-2023
+PRD-00315,Kaveri Spice Pack Pro,Groceries,Spice Pack,19.77,FALSE,17.5,10.5,7.3,100314.22,FALSE,FALSE,FALSE,37,2.59,new,22-07-2022
+PRD-00375,UrbanCraft Spice Pack Max,Groceries,Spice Pack,2.36,FALSE,26.4,69.2,68.4,154022.56,TRUE,FALSE,FALSE,464,2.89,clearance|eco,28-08-2023
+PRD-00200,Tamira Vacuum Cleaner Pro,Home Appliance,Vacuum Cleaner,29.18,FALSE,136,89.7,30,75117.53,TRUE,FALSE,FALSE,339,3.71,bestseller|new,21-12-2021
+PRD-00006,UrbanCraft Tablet,Electronics,Tablet,1.27,FALSE,109.4,105,58.1,1905.14,TRUE,FALSE,FALSE,117,4.94,bestseller|clearance,14-10-2021
+PRD-00785,Meridian Novel Pro,Books,Novel,1.03,FALSE,153.7,83.2,117.4,18855.52,TRUE,FALSE,FALSE,337,2.72,none,04-11-2022
+PRD-00332,UrbanCraft Dry Fruits Pro,Groceries,Dry Fruits,8.2,TRUE,38.7,86.5,90.7,40424.79,FALSE,FALSE,FALSE,217,3.62,clearance,18-07-2023
+PRD-00716,Tamira Steel Coil 2024,Industrial,Steel Coil,3727.08,FALSE,96.69999999999999,52.7,99.85,140672.46,FALSE,TRUE,FALSE,886,3.95,fragile-handle,02-08-2023
+PRD-00283,Vayu Study Table Pro,Furniture,Study Table,26.73,FALSE,86.9,50,144.9,168234.89,FALSE,FALSE,FALSE,199,2.79,bestseller|new,21-07-2022
+PRD-00733,Nexon Steel Coil 2024,Industrial,Steel Coil,4168.34,TRUE,89,47.1,2.6,174524.5,FALSE,TRUE,FALSE,70,4.17,bestseller|fragile-handle,17-11-2020
+PRD-00355,Meridian Cooking Oil,Groceries,Cooking Oil,9.73,FALSE,141.6,92.6,133,18954.07,FALSE,FALSE,FALSE,880,3.39,none,10-08-2021
+PRD-00143,Vayu Air Purifier Lite,Home Appliance,Air Purifier,23.305,FALSE,60.4,79.5,87.9,49364.65,FALSE,FALSE,FALSE,105,4.76,new|clearance,24-10-2023
+PRD-00531,Meridian Running Shoes,Apparel,Running Shoes,0.82,TRUE,126.8,17.8,6.5,103312.75,FALSE,FALSE,FALSE,300,3.68,new|premium|clearance,26-11-2023
+PRD-00430,Vayu Running Shoes Classic,Apparel,Running Shoes,0.815,FALSE,105.1,67.1,46.2,188496.08,FALSE,FALSE,FALSE,415,4.92,eco|bestseller,22-01-2021
+PRD-00310,Kaveri Office Chair 2024,Furniture,Office Chair,109.16,TRUE,84.1,64.5,132.8,33389.14,FALSE,FALSE,FALSE,477,4.84,eco|fragile-handle|bestseller,16-08-2022
+PRD-00522,Kaveri Running Shoes Pro,Apparel,Running Shoes,1.13,FALSE,168.7,16,124.8,154814.09,FALSE,FALSE,FALSE,78,4.03,new,27-07-2023
+PRD-00784,Vayu Novel 2024,Books,Novel,2.15,FALSE,17.3,14.7,36.6,179779.66,FALSE,FALSE,FALSE,734,3.8,bestseller,23-12-2020
+PRD-00304,Meridian Recliner,Furniture,Recliner,107.11,FALSE,133.9,68.4,82.4,135047.2,FALSE,FALSE,FALSE,267,3.76,eco,23-09-2023
+PRD-00587,Meridian Vaccine Box Classic,Pharma,Vaccine Box,3.58,FALSE,177.3,11.4,15.5,111443.31,TRUE,TRUE,FALSE,107,3.88,bestseller|eco,22-09-2022
+PRD-00632,Nexon Insulin Pack,Pharma,Insulin Pack,2.43,FALSE,49.1,90,88.6,140920.66,TRUE,TRUE,FALSE,384,3.09,premium|fragile-handle,07-09-2022
+PRD-00477,Kaveri Running Shoes,Apparel,Running Shoes,0.61,FALSE,39,116.8,133.9,13831.51,FALSE,FALSE,FALSE,135,2.74,eco|fragile-handle|premium,01-12-2020
+PRD-00294,Nexon Study Table,Furniture,Study Table,73.11,FALSE,47.3,78.1,10.2,91375.26,TRUE,FALSE,FALSE,445,4.44,premium,09-09-2023
+PRD-00082,Kaveri Smartwatch Pro,Electronics,Smartwatch,1.04,FALSE,17,99.5,5.2,102226.09,TRUE,FALSE,FALSE,90,4.3,none,02-05-2021
+PRD-00027,Kaveri Laptop Lite,Electronics,Laptop,2,TRUE,154.3,32.1,141.2,51361.65,TRUE,FALSE,FALSE,165,3.46,none,10-08-2023
+PRD-00101,Zenith Tablet Max,Electronics,Tablet,1.69,TRUE,117.6,64.8,143.9,139710.87,FALSE,FALSE,FALSE,534,4.47,bestseller,04-02-2023
+PRD-00058,Tamira Smartphone Max,Electronics,Smartphone,1.8250000000000002,FALSE,98.4,65.8,110.8,162979.27,FALSE,FALSE,FALSE,414,4.3,none,24-07-2022
+PRD-00192,Tamira Mixer Grinder 2024,Home Appliance,Mixer Grinder,17.69,FALSE,65.8,26.9,55.7,46315.28,FALSE,FALSE,FALSE,771,4.65,premium|fragile-handle,01-05-2023
+PRD-00235,Meridian Office Chair Lite,Furniture,Office Chair,94.41,FALSE,67.5,68.1,69.9,124352.26,FALSE,FALSE,FALSE,720,3.28,clearance|fragile-handle|eco,01-05-2021
+PRD-00775,Aravind Novel Pro,Books,Novel,1.42,FALSE,23.2,37.4,46.1,75534.94,TRUE,FALSE,FALSE,595,3.11,clearance|new|bestseller,02-02-2023
+PRD-00280,Nexon Office Chair Pro,Furniture,Office Chair,117.58,FALSE,147.8,39.9,91.5,139607.58,TRUE,FALSE,FALSE,94,3.13,bestseller|fragile-handle,19-02-2022
+PRD-00756,UrbanCraft Novel Pro,Books,Novel,0.94,TRUE,179.3,35.7,34.2,166335.45,FALSE,FALSE,FALSE,854,4.64,premium|bestseller|clearance,13-05-2023
+PRD-00385,Kaveri Dry Fruits Max,Groceries,Dry Fruits,19.31,TRUE,127.5,72.3,4.6,138485.1,FALSE,FALSE,FALSE,739,2.63,bestseller|premium,14-11-2021
+PRD-00803,Aravind Comic Set Pro,Books,Comic Set,2.4,FALSE,118.2,41.6,42.7,37604.28,FALSE,FALSE,FALSE,567,3.8,none,11-12-2021
+PRD-00793,Nexon Novel Classic,Books,Novel,3.26,FALSE,53.6,8.7,82.4,71535.98,TRUE,FALSE,FALSE,195,4.86,eco|premium,28-04-2023
+PRD-00007,Tamira Smartwatch Classic,Electronics,Smartwatch,0.64,FALSE,25.6,88.3,30.5,139086.3,TRUE,FALSE,FALSE,728,4.34,fragile-handle|bestseller|clearance,02-10-2022
+PRD-00767,Kaveri Textbook Lite,Books,Textbook,3.94,FALSE,116,111.7,116.8,163296.05,FALSE,FALSE,FALSE,233,3.05,premium,15-12-2020
+PRD-00467,Vayu T-Shirt Lite,Apparel,T-Shirt,0.79,FALSE,80.2,45.3,49.9,52608.04,FALSE,FALSE,FALSE,581,3.47,fragile-handle|bestseller,03-07-2023
+PRD-00438,Kaveri Jacket Lite,Apparel,Jacket,1,FALSE,95.8,12.8,134.2,49084.38,FALSE,FALSE,FALSE,732,4.11,premium|new|eco,24-10-2021
+PRD-00742,Nexon Steel Coil,Industrial,Steel Coil,3006.67,FALSE,96.69999999999999,52.7,99.85,137984.71,TRUE,TRUE,FALSE,67,3.95,new|bestseller,16-06-2023
+PRD-00459,Kaveri T-Shirt Pro,Apparel,T-Shirt,1.23,FALSE,94.3,114,134.7,164398.58,FALSE,FALSE,FALSE,652,4.07,bestseller,06-08-2023
+PRD-00579,Zenith Medical Kit Max,Pharma,Medical Kit,2.32,TRUE,167.2,13.9,82,180793.83,TRUE,TRUE,FALSE,0,4.11,eco|clearance|premium,13-04-2023
+PRD-00259,Nexon Study Table Classic,Furniture,Study Table,119.67,FALSE,54.7,47.6,21.3,148990.19,TRUE,FALSE,FALSE,877,4.13,fragile-handle|eco|premium,02-06-2023
+PRD-00583,Tamira Vaccine Box 2024,Pharma,Vaccine Box,0.51,FALSE,35.9,52.8,49.8,127646.42,TRUE,TRUE,FALSE,364,3.38,fragile-handle|new,29-09-2020
+PRD-00164,UrbanCraft Mixer Grinder Pro,Home Appliance,Mixer Grinder,39.68,FALSE,105.1,98.6,74.5,56189,TRUE,FALSE,FALSE,527,4.8,clearance|new|fragile-handle,23-11-2022
+PRD-00242,Nexon Office Chair Classic,Furniture,Office Chair,107.54,TRUE,62.5,38.7,52.5,114643.95,FALSE,FALSE,FALSE,51,3.97,fragile-handle|premium|new,20-04-2023
+PRD-00502,Tamira Saree Pro,Apparel,Saree,0.79,FALSE,106.4,61.3,56.6,173075.18,FALSE,FALSE,FALSE,79,3.1,none,31-07-2022
+PRD-00254,Aravind Study Table Classic,Furniture,Study Table,55.76,FALSE,37.7,21.3,102.3,103173.78,FALSE,FALSE,FALSE,729,3.83,eco,11-10-2022
+PRD-00499,Meridian Saree Classic,Apparel,Saree,1.81,FALSE,12.5,90.4,113.5,71756.81,TRUE,FALSE,FALSE,725,4.11,clearance|bestseller|premium,11-11-2022
+PRD-00121,Tamira Vacuum Cleaner Pro,Home Appliance,Vacuum Cleaner,20.77,TRUE,137,93.5,117.7,120447.66,TRUE,FALSE,FALSE,346,3.8,premium|new|clearance,20-09-2020
+PRD-00514,Meridian Saree Classic,Apparel,Saree,1.03,FALSE,106.4,61.3,56.6,145947.24,FALSE,FALSE,FALSE,178,4.89,premium|new,19-05-2022
+PRD-00094,Nexon Smartphone Classic,Electronics,Smartphone,2.91,FALSE,164.9,12.9,110.8,14229.58,FALSE,FALSE,FALSE,315,2.51,fragile-handle,21-07-2023
+PRD-00214,Nexon Bookshelf Max,Furniture,Bookshelf,66.21,FALSE,156.7,56.1,93.4,98625.49,TRUE,FALSE,FALSE,378,4.13,premium|fragile-handle,12-11-2023
+PRD-00144,Aravind Mixer Grinder,Home Appliance,Mixer Grinder,36.49,TRUE,23.6,10.7,89.4,154848,TRUE,FALSE,FALSE,811,4.51,clearance,06-02-2022
+PRD-00537,Nexon Jacket Max,Apparel,Jacket,1.1,TRUE,27.3,40.6,47.9,25145.5,FALSE,FALSE,FALSE,128,3.22,bestseller|fragile-handle,02-06-2022
+PRD-00631,Tamira Insulin Pack Pro,Pharma,Insulin Pack,0.58,TRUE,130.4,25.2,34.4,31260.39,FALSE,TRUE,FALSE,701,4.65,eco|new,15-11-2020
+PRD-00142,Nexon Vacuum Cleaner Classic,Home Appliance,Vacuum Cleaner,35.67,FALSE,171.6,101.4,138,112244.6,TRUE,FALSE,FALSE,580,3.89,bestseller|premium|fragile-handle,01-06-2023
+PRD-00796,Vayu Textbook 2024,Books,Textbook,1.13,TRUE,68.9,97.9,77.3,58384.97,FALSE,FALSE,FALSE,145,2.96,none,09-09-2023
+PRD-00437,UrbanCraft T-Shirt Lite,Apparel,T-Shirt,0.64,FALSE,110.2,48.6,40,147014.32,TRUE,FALSE,FALSE,430,4.84,premium|new|eco,27-05-2022
+PRD-00065,Vayu Tablet Classic,Electronics,Tablet,0.53,TRUE,93.2,57.5,7.5,81571.21,TRUE,FALSE,FALSE,322,3.4,bestseller|premium,24-05-2022
+PRD-00132,Kaveri Air Purifier Max,Home Appliance,Air Purifier,17.44,FALSE,57.7,27.8,137.8,124909.81,FALSE,FALSE,FALSE,480,4.53,none,02-07-2023
+PRD-00761,Kaveri Textbook Pro,Books,Textbook,2.8,TRUE,24.8,75.7,124.3,141358.54,FALSE,FALSE,FALSE,94,3.5,new|clearance|bestseller,06-12-2022
+PRD-00350,Vayu Rice Bag Max,Groceries,Rice Bag,3.8,FALSE,29.1,71.3,21.8,85363,FALSE,FALSE,FALSE,9,2.7,none,21-03-2022
+PRD-00726,Nexon Steel Coil Pro,Industrial,Steel Coil,3006.67,FALSE,96.69999999999999,52.7,99.85,149693.98,FALSE,TRUE,FALSE,166,4.08,bestseller,12-09-2022
+PRD-00496,UrbanCraft Running Shoes Pro,Apparel,Running Shoes,0.64,FALSE,125.8,104.9,121.2,174724.53,TRUE,FALSE,FALSE,44,2.59,new|eco,21-03-2021
+PRD-00316,Aravind Dry Fruits Max,Groceries,Dry Fruits,20.71,TRUE,113,69.2,122.8,142420.1,FALSE,FALSE,FALSE,819,3.36,bestseller|clearance|premium,24-04-2022
+PRD-00187,Aravind Vacuum Cleaner 2024,Home Appliance,Vacuum Cleaner,32.93,TRUE,96.3,18.8,19.9,38293.09,TRUE,FALSE,FALSE,310,4.18,premium,20-08-2021
+PRD-00051,Vayu Headphones Classic,Electronics,Headphones,1.06,FALSE,121.4,105.9,19.9,72594.24,TRUE,FALSE,FALSE,303,4.24,premium|new,09-02-2021
+PRD-00271,Kaveri Recliner 2024,Furniture,Recliner,117.93,FALSE,111.6,51,114.8,111766.8,FALSE,FALSE,FALSE,115,4.91,premium|bestseller,16-07-2023
+PRD-00134,Zenith Air Purifier Classic,Home Appliance,Air Purifier,19.7,TRUE,141,6.2,122.3,142287.03,TRUE,FALSE,FALSE,773,4.16,eco|premium|new,27-02-2022
+PRD-00581,Vayu Vaccine Box,Pharma,Vaccine Box,0.42,FALSE,171.5,5,118.9,168624.97,TRUE,TRUE,FALSE,97,3.12,bestseller,22-09-2020
+PRD-00495,Vayu Saree Lite,Apparel,Saree,1.88,TRUE,156.9,73.2,77.5,24306.56,TRUE,FALSE,FALSE,758,3.35,fragile-handle|eco,22-10-2023
+PRD-00520,Vayu T-Shirt 2024,Apparel,T-Shirt,0.69,FALSE,48.1,50.3,70.2,105619.75,FALSE,FALSE,FALSE,788,3.75,premium,04-01-2022
+PRD-00791,Zenith Comic Set Max,Books,Comic Set,1,FALSE,136,100.2,81.8,26279.03,FALSE,FALSE,FALSE,620,3.72,none,03-03-2021
+PRD-00341,Zenith Dry Fruits Classic,Groceries,Dry Fruits,20.76,TRUE,70,22.9,120.8,32824.49,FALSE,FALSE,FALSE,662,4.03,premium|new|bestseller,26-03-2023
+PRD-00744,Nexon Comic Set Pro,Books,Comic Set,0.59,FALSE,140.6,74.2,146,43982.97,TRUE,FALSE,FALSE,534,4.6,fragile-handle,21-08-2023
+PRD-00729,Kaveri Generator Unit 2024,Industrial,Generator Unit,4388.83,TRUE,50.1,105.7,65.7,46579.95,FALSE,TRUE,FALSE,215,4.82,premium,09-02-2022
+PRD-00322,Tamira Spice Pack Lite,Groceries,Spice Pack,23.72,TRUE,97.8,93.6,117.7,60125.61,FALSE,FALSE,FALSE,722,4,bestseller|clearance|eco,02-12-2023
+PRD-00564,Zenith Vaccine Box,Pharma,Vaccine Box,1.82,FALSE,9.1,34.3,30.8,54454.99,TRUE,TRUE,FALSE,76,4.36,new|eco,23-09-2021
+PRD-00638,Vayu Medical Kit Max,Pharma,Medical Kit,3.5,TRUE,161.1,33.4,74.1,14796.93,FALSE,TRUE,FALSE,782,2.93,none,26-08-2021
+PRD-00086,Kaveri Tablet Lite,Electronics,Tablet,1.7,FALSE,8.4,6.2,3.5,157139.74,TRUE,FALSE,FALSE,80,4.22,fragile-handle|premium,25-01-2021
+PRD-00406,Kaveri Cooking Oil Lite,Groceries,Cooking Oil,15.75,FALSE,104.8,19.1,112.1,177837.85,FALSE,FALSE,FALSE,354,4.78,bestseller,01-09-2021
+PRD-00374,Meridian Cooking Oil Classic,Groceries,Cooking Oil,1.7,TRUE,5.9,11.5,79.8,111434.08,TRUE,FALSE,FALSE,21,4.52,none,30-04-2023
+PRD-00068,Meridian Smartphone,Electronics,Smartphone,1.79,FALSE,141.4,8.9,131.7,180253.96,FALSE,FALSE,FALSE,689,3.93,clearance,24-10-2022
+PRD-00100,Nexon Laptop Classic,Electronics,Laptop,2.98,FALSE,121.3,46.5,123.2,76892.69,TRUE,FALSE,FALSE,520,4.36,fragile-handle|bestseller|premium,18-08-2022
+PRD-00361,Nexon Cooking Oil Max,Groceries,Cooking Oil,6.3,FALSE,113.3,78.4,21.7,51345.02,FALSE,FALSE,FALSE,495,3.34,new|premium,27-10-2021
+PRD-00131,Aravind Air Purifier Max,Home Appliance,Air Purifier,26.91,FALSE,121.8,83.8,87.9,148874.72,FALSE,FALSE,FALSE,842,2.98,clearance,12-03-2022
+PRD-00005,Aravind Tablet 2024,Electronics,Tablet,1.31,FALSE,26.6,54.8,22.9,11591.58,TRUE,FALSE,FALSE,618,2.97,fragile-handle,03-05-2023
+PRD-00135,Aravind Air Purifier,Home Appliance,Air Purifier,4.28,FALSE,70.4,79.5,7.8,20037.11,TRUE,FALSE,FALSE,278,4.95,new|premium|eco,09-11-2021
+PRD-00571,Meridian Vaccine Box 2024,Pharma,Vaccine Box,3.13,FALSE,125,103.7,88,104601.69,TRUE,TRUE,FALSE,259,3.11,fragile-handle,28-12-2021
+PRD-00354,Nexon Spice Pack 2024,Groceries,Spice Pack,24.88,FALSE,58,15.7,61.7,136429.92,TRUE,FALSE,FALSE,314,3.35,fragile-handle|new,26-01-2022
+PRD-00382,Kaveri Dry Fruits Classic,Groceries,Dry Fruits,18.19,TRUE,48.9,49.7,131.3,93985.6,FALSE,FALSE,FALSE,36,2.91,new|fragile-handle,14-09-2022
+PRD-00163,Vayu Mixer Grinder Max,Home Appliance,Mixer Grinder,7.18,FALSE,107.3,60,54.8,77058.49,FALSE,FALSE,FALSE,141,3.52,none,29-09-2020
+PRD-00585,Nexon Medical Kit Max,Pharma,Medical Kit,2.25,FALSE,39.1,34.3,97.9,130113.13,TRUE,TRUE,FALSE,50,4.98,new|clearance,15-06-2021
+PRD-00198,Aravind Air Purifier Lite,Home Appliance,Air Purifier,40.04,FALSE,57.2,31.4,60.4,95875.59,FALSE,FALSE,FALSE,754,3.01,premium,30-04-2022
+PRD-00655,Aravind Generator Unit,Industrial,Generator Unit,3351.13,FALSE,162.7,58.5,119.3,184524.68,FALSE,TRUE,FALSE,132,2.99,new,24-04-2023
+PRD-00567,UrbanCraft Medical Kit,Pharma,Medical Kit,1.54,FALSE,64.7,61.5,27.6,126478.16,FALSE,TRUE,TRUE,232,3.89,bestseller,30-10-2022
+PRD-00418,Vayu Saree Classic,Apparel,Saree,1.93,FALSE,49.8,102.2,88.5,114535.04,TRUE,FALSE,FALSE,381,2.72,clearance,28-08-2022
+PRD-00474,Vayu Jacket 2024,Apparel,Jacket,0.5,FALSE,89.2,43.9,8.5,89928.67,FALSE,FALSE,FALSE,262,3.43,premium|eco,23-06-2023
+PRD-00668,Kaveri Generator Unit,Industrial,Generator Unit,752.74,FALSE,169.4,94.3,146.8,26516.19,FALSE,TRUE,FALSE,335,2.78,fragile-handle,06-05-2023
+PRD-00536,Aravind Saree,Apparel,Saree,0.66,FALSE,107.5,69,61.4,15310.18,TRUE,FALSE,FALSE,68,3.92,premium|new|fragile-handle,30-08-2022
+PRD-00297,Meridian Bookshelf Lite,Furniture,Bookshelf,112.01,TRUE,52.9,41.9,47.2,54332.38,FALSE,FALSE,FALSE,817,4.79,none,25-03-2021
+PRD-00804,Nexon Novel Lite,Books,Novel,3.54,TRUE,61.4,62.2,77.1,9063.2,FALSE,FALSE,FALSE,483,4.63,new|premium,02-11-2023
+PRD-00752,Tamira Comic Set Classic,Books,Comic Set,1.67,FALSE,18.4,89.1,98.2,63878.32,TRUE,FALSE,FALSE,308,4.07,bestseller|clearance,05-10-2021
+PRD-00821,Nexon Comic Set 2024,Books,Comic Set,1.29,TRUE,170.7,51.4,96.2,90976.77,FALSE,FALSE,FALSE,801,4.71,none,07-10-2023
+PRD-00577,Nexon Insulin Pack 2024,Pharma,Insulin Pack,0.35,FALSE,66.5,116.1,101.2,68190.8,FALSE,TRUE,FALSE,827,3.48,premium|new|eco,02-11-2023
+PRD-00636,Zenith Medical Kit,Pharma,Medical Kit,1.81,FALSE,10.8,97.6,71.2,124804.73,FALSE,TRUE,TRUE,509,3.73,clearance|eco,17-11-2023
+PRD-00572,Tamira Vaccine Box Lite,Pharma,Vaccine Box,3.71,FALSE,90.1,43.4,76.2,148805.1,TRUE,TRUE,FALSE,253,3.84,premium,06-10-2021
+PRD-00004,Aravind Smartphone Max,Electronics,Smartphone,2.21,TRUE,142,47.5,47.4,188846.3,TRUE,FALSE,FALSE,561,4.64,clearance,12-03-2022
+PRD-00620,Meridian Vaccine Box Max,Pharma,Vaccine Box,4.32,TRUE,100.9,32,95.9,44866.79,TRUE,TRUE,FALSE,246,3.7,eco,14-11-2023
+PRD-00233,Tamira Recliner Classic,Furniture,Recliner,77.58,TRUE,58.6,82.1,48.2,151373.89,FALSE,FALSE,FALSE,646,3.66,new,30-07-2023
+PRD-00402,Zenith Dry Fruits 2024,Groceries,Dry Fruits,17.59,TRUE,108.1,65.9,75,33197.77,FALSE,FALSE,FALSE,78,3.1,premium|clearance|fragile-handle,25-01-2022
+PRD-00677,UrbanCraft Steel Coil 2024,Industrial,Steel Coil,4242.92,FALSE,156.6,36,22.3,96036.08,FALSE,TRUE,FALSE,700,2.97,clearance,07-11-2023
+PRD-00301,Meridian Study Table Max,Furniture,Study Table,53.79,TRUE,159.6,66.8,71.9,84298.24,FALSE,FALSE,FALSE,383,3.56,bestseller|clearance,30-01-2023
+PRD-00621,Vayu Medical Kit Max,Pharma,Medical Kit,0.91,FALSE,22.2,46,29.1,84238.36,TRUE,TRUE,TRUE,300,3.86,new,17-08-2023
+PRD-00393,Vayu Spice Pack Max,Groceries,Spice Pack,14.94,TRUE,20.9,25.7,86.7,1328.62,FALSE,FALSE,FALSE,696,3.67,eco,22-07-2021
+PRD-00118,Aravind Mixer Grinder Max,Home Appliance,Mixer Grinder,6.48,FALSE,93.5,90.8,86.7,20094.41,TRUE,FALSE,FALSE,622,2.63,new|bestseller|fragile-handle,15-01-2023
+PRD-00434,Kaveri Running Shoes 2024,Apparel,Running Shoes,1.38,TRUE,38.7,109.2,145.3,104947.17,FALSE,FALSE,FALSE,405,3.67,bestseller,12-08-2023
+PRD-00379,Vayu Spice Pack,Groceries,Spice Pack,12.32,TRUE,172.8,100,97.5,114924.03,FALSE,FALSE,FALSE,789,4.71,none,08-06-2022
+PRD-00532,Nexon Saree Classic,Apparel,Saree,1.17,FALSE,167.1,37.1,6.9,181691.65,TRUE,FALSE,FALSE,388,3.77,new|eco|premium,05-11-2021
+PRD-00476,Vayu Jacket Classic,Apparel,Jacket,1.37,TRUE,88.1,10.4,66,32970.59,TRUE,FALSE,FALSE,801,4.56,fragile-handle|clearance,08-03-2022
+PRD-00494,Kaveri Saree Classic,Apparel,Saree,0.95,FALSE,141.4,61.3,149.2,100930.1,TRUE,FALSE,FALSE,806,4.9,fragile-handle|eco,25-08-2021
+PRD-00128,Aravind Vacuum Cleaner Lite,Home Appliance,Vacuum Cleaner,41.89,TRUE,22,63.6,93.6,113728.06,TRUE,FALSE,FALSE,379,3.81,none,01-11-2020
+PRD-00713,Aravind Generator Unit Lite,Industrial,Generator Unit,3730.87,FALSE,153.8,39.9,10.6,135618.13,FALSE,TRUE,FALSE,661,4.83,clearance,22-04-2023
+PRD-00500,Nexon Running Shoes 2024,Apparel,Running Shoes,1.75,FALSE,126.6,104.3,108.7,164216.88,FALSE,FALSE,FALSE,448,3.71,clearance|eco|premium,15-05-2022
+PRD-00193,Zenith Vacuum Cleaner Max,Home Appliance,Vacuum Cleaner,44.92,TRUE,151,67.4,73.7,136702.58,TRUE,FALSE,FALSE,553,2.98,premium,20-09-2023
+PRD-00660,Tamira Steel Coil Max,Industrial,Steel Coil,3620.73,FALSE,44.4,57,114,159957.06,FALSE,TRUE,FALSE,788,2.67,clearance,04-06-2021
+PRD-00755,Nexon Novel 2024,Books,Novel,2.47,FALSE,85.4,37.8,3,133861.34,TRUE,FALSE,FALSE,877,4.76,eco|bestseller,01-11-2023
+PRD-00116,Tamira Vacuum Cleaner Max,Home Appliance,Vacuum Cleaner,39.35,FALSE,8.1,51.7,100.8,158842.19,TRUE,FALSE,FALSE,851,3.52,fragile-handle|bestseller,23-09-2020
+PRD-00152,Tamira Vacuum Cleaner Max,Home Appliance,Vacuum Cleaner,40.82,FALSE,10.7,57.2,78.8,77854.02,FALSE,FALSE,FALSE,114,2.89,eco|clearance,14-09-2022
+PRD-00136,Meridian Mixer Grinder Pro,Home Appliance,Mixer Grinder,36.9,FALSE,167.4,95.1,121.9,110960.98,TRUE,FALSE,FALSE,30,4.02,premium|fragile-handle,15-11-2021
+PRD-00177,Tamira Microwave,Home Appliance,Microwave,16.67,FALSE,138.1,36.6,146.9,132309.09,FALSE,FALSE,FALSE,696,2.84,eco|new,20-01-2023
+PRD-00422,Nexon Jacket,Apparel,Jacket,1.18,FALSE,79.1,53.2,95.7,81873.67,FALSE,FALSE,FALSE,152,4.83,fragile-handle|bestseller,09-12-2020
+PRD-00460,Meridian T-Shirt Lite,Apparel,T-Shirt,0.53,FALSE,154.3,101.3,79.5,142887.11,FALSE,FALSE,FALSE,784,4.64,none,08-10-2020
+PRD-00774,Tamira Novel 2024,Books,Novel,2.72,TRUE,135,52.1,145,89570.12,FALSE,FALSE,FALSE,598,4.49,clearance|premium|eco,18-01-2022
+PRD-00146,Vayu Microwave Classic,Home Appliance,Microwave,36,FALSE,92.1,64.1,140.6,22488.19,FALSE,FALSE,FALSE,631,3.64,premium,27-11-2021
+PRD-00728,Vayu Generator Unit 2024,Industrial,Generator Unit,3328.18,FALSE,129.5,66.8,71.3,42099.59,TRUE,TRUE,FALSE,659,4.64,none,01-01-2022
+PRD-00425,Nexon T-Shirt Max,Apparel,T-Shirt,1.07,FALSE,13.3,53.4,74.9,36063.82,FALSE,FALSE,FALSE,537,3.41,none,18-01-2022
+PRD-00045,Zenith Smartwatch Lite,Electronics,Smartwatch,2.68,FALSE,90.2,114.5,3.3,108040.49,TRUE,FALSE,FALSE,47,2.96,eco,09-07-2022
+PRD-00797,UrbanCraft Textbook Classic,Books,Textbook,2.77,FALSE,81,22.2,126.5,157774.48,FALSE,FALSE,FALSE,844,4.62,eco|premium|fragile-handle,13-10-2021
+PRD-00491,Aravind Jacket Classic,Apparel,Jacket,1.47,FALSE,134.2,39.1,138.3,146687.8,FALSE,FALSE,FALSE,275,3.81,fragile-handle|eco|new,24-09-2023
+PRD-00216,UrbanCraft Bookshelf Classic,Furniture,Bookshelf,96.95,FALSE,89.3,94.6,100.7,104385.12,FALSE,FALSE,FALSE,899,3.97,none,21-09-2023
+PRD-00731,Meridian Steel Coil Max,Industrial,Steel Coil,1855.54,FALSE,137.2,40.3,38.3,143808.52,FALSE,TRUE,FALSE,637,3.69,fragile-handle,16-01-2022
+PRD-00080,Kaveri Smartwatch 2024,Electronics,Smartwatch,0.49,FALSE,90.2,10.4,11.6,178698.33,FALSE,FALSE,FALSE,695,3.47,eco,27-03-2022
+PRD-00203,Meridian Microwave,Home Appliance,Microwave,4.92,TRUE,49.4,36,77.2,169756.48,TRUE,FALSE,FALSE,855,4.13,premium|eco|new,13-09-2023
+PRD-00403,UrbanCraft Spice Pack Classic,Groceries,Spice Pack,1.42,FALSE,158.8,72.9,136.2,72039.06,TRUE,FALSE,FALSE,241,3.22,bestseller,10-12-2020
+PRD-00286,Tamira Recliner 2024,Furniture,Recliner,115.39,FALSE,156.5,78.4,46.3,179099.09,FALSE,FALSE,FALSE,3,4.12,none,21-06-2023
+PRD-00061,Kaveri Headphones 2024,Electronics,Headphones,2.96,FALSE,40.7,103.9,114,160278.54,TRUE,FALSE,FALSE,832,4.72,eco|fragile-handle,23-09-2022
+PRD-00160,Meridian Mixer Grinder Classic,Home Appliance,Mixer Grinder,25.43,FALSE,43.7,51.7,54.8,148320.02,TRUE,FALSE,FALSE,176,4.54,clearance|bestseller,19-03-2021
+PRD-00413,Tamira Cooking Oil Lite,Groceries,Cooking Oil,17.18,TRUE,74.2,14.1,79.8,151673.94,FALSE,FALSE,FALSE,682,3.34,clearance|bestseller|eco,04-09-2022
+PRD-00241,Meridian Study Table Pro,Furniture,Study Table,70.57,FALSE,110.4,95.1,118.3,128734.66,FALSE,FALSE,FALSE,540,3.31,new|eco|premium,26-01-2023
+PRD-00285,Kaveri Study Table Classic,Furniture,Study Table,84.64,FALSE,115,63,136.3,180067.66,TRUE,FALSE,FALSE,217,4.74,eco|new|fragile-handle,22-07-2023
+PRD-00538,Nexon Medical Kit Lite,Pharma,Medical Kit,1.56,TRUE,109,68.3,16.6,108824.92,FALSE,TRUE,TRUE,606,3.69,none,18-07-2022
+PRD-00644,Aravind Steel Coil Classic,Industrial,Steel Coil,3856.39,TRUE,104.6,57.1,141.7,38605,FALSE,TRUE,FALSE,504,3.87,clearance|new,09-09-2023
+PRD-00561,UrbanCraft Vaccine Box Lite,Pharma,Vaccine Box,1.96,FALSE,102.6,96.7,48.6,124771.21,TRUE,TRUE,TRUE,565,3.52,none,27-12-2020
+PRD-00211,Aravind Bookshelf Max,Furniture,Bookshelf,91.39,FALSE,147.4,31.1,116.4,99410.18,FALSE,FALSE,FALSE,716,3.7,none,04-08-2022
+PRD-00201,Vayu Microwave Max,Home Appliance,Microwave,24.23,FALSE,116.1,33.1,32.3,130878.49,TRUE,FALSE,FALSE,767,4.39,none,26-05-2023
+PRD-00691,Vayu Steel Coil,Industrial,Steel Coil,2681.28,FALSE,131.2,108.6,64.8,115790,FALSE,TRUE,FALSE,784,3.95,none,15-02-2023
+PRD-00611,Kaveri Insulin Pack Lite,Pharma,Insulin Pack,4.53,FALSE,56.6,64.4,118.8,98242.68,TRUE,TRUE,FALSE,380,4.47,eco,13-08-2023
+PRD-00347,Aravind Dry Fruits Pro,Groceries,Dry Fruits,23.89,FALSE,108.1,21.9,103,84615.07,TRUE,FALSE,FALSE,548,4.65,none,20-01-2023
+PRD-00154,Kaveri Air Purifier Max,Home Appliance,Air Purifier,16.63,FALSE,50.7,67,44,19131.58,TRUE,FALSE,FALSE,739,2.69,bestseller|eco|fragile-handle,10-11-2021
+PRD-00109,Nexon Tablet,Electronics,Tablet,1.27,FALSE,76.9,111.7,107,90046.35,TRUE,FALSE,FALSE,475,2.5,new,23-05-2023
+PRD-00507,Zenith Jacket,Apparel,Jacket,0.41,FALSE,29.5,31.5,23.8,12092.9,TRUE,FALSE,FALSE,699,3.79,none,15-05-2023
+PRD-00652,Aravind Steel Coil 2024,Industrial,Steel Coil,2564.06,FALSE,111.3,19.8,29.3,29192.36,FALSE,TRUE,FALSE,414,4.33,fragile-handle|bestseller|clearance,03-01-2021
+PRD-00197,Aravind Microwave,Home Appliance,Microwave,5.79,FALSE,102,57.9,94.9,105444,TRUE,FALSE,FALSE,626,3.8,none,16-06-2023
+PRD-00330,Tamira Rice Bag Max,Groceries,Rice Bag,15.98,FALSE,34.3,35,86.5,100300.35,FALSE,FALSE,FALSE,187,4.29,clearance,08-12-2022
+PRD-00705,Aravind Steel Coil Classic,Industrial,Steel Coil,521.97,FALSE,57.9,116.3,22.6,130694.31,TRUE,TRUE,FALSE,286,2.91,bestseller|clearance|eco,10-04-2023
+PRD-00170,Meridian Vacuum Cleaner Lite,Home Appliance,Vacuum Cleaner,41.27,FALSE,34.1,79.6,137.3,67026.07,TRUE,FALSE,FALSE,453,4.06,clearance,10-11-2021
+PRD-00029,Meridian Headphones Max,Electronics,Headphones,1.87,FALSE,128.5,23.3,15.9,93689.64,FALSE,FALSE,FALSE,713,2.86,new|clearance,09-11-2022
+PRD-00141,Meridian Vacuum Cleaner Pro,Home Appliance,Vacuum Cleaner,22.46,FALSE,74.4,85.2,73.5,45450.08,TRUE,FALSE,FALSE,873,4.72,premium|fragile-handle,02-08-2022
+PRD-00313,Aravind Dry Fruits Pro,Groceries,Dry Fruits,16.58,TRUE,115.9,13.8,83.2,150196.71,TRUE,FALSE,FALSE,510,2.67,eco|fragile-handle,24-11-2021
+PRD-00282,Nexon Office Chair Pro,Furniture,Office Chair,51.97,FALSE,121.7,44.4,14.8,8627.92,FALSE,FALSE,FALSE,502,4.77,premium|fragile-handle,23-10-2021
+PRD-00372,Aravind Rice Bag Classic,Groceries,Rice Bag,20.44,TRUE,119.3,92.3,8.3,46885.01,FALSE,FALSE,FALSE,114,4.09,clearance|eco|fragile-handle,18-08-2023
+PRD-00540,Vayu Insulin Pack Max,Pharma,Insulin Pack,2.04,FALSE,113.5,61.8,71.8,125125.92,TRUE,TRUE,TRUE,776,4.61,bestseller|premium|eco,10-06-2021
+PRD-00762,Meridian Novel 2024,Books,Novel,2.67,FALSE,33.4,113.9,116.3,109168.62,TRUE,FALSE,FALSE,646,4.46,none,09-12-2021
+PRD-00471,Aravind Running Shoes 2024,Apparel,Running Shoes,1.93,FALSE,126.3,13.2,149.2,122848.96,TRUE,FALSE,FALSE,242,3.95,none,02-01-2021
+PRD-00667,Nexon Motor Assembly Lite,Industrial,Motor Assembly,3797.74,FALSE,166.4,50,118.1,14766.45,FALSE,TRUE,FALSE,234,3.79,premium|eco,25-12-2020
+PRD-00153,Meridian Microwave Lite,Home Appliance,Microwave,21.43,FALSE,113,94.4,104.1,57053.27,TRUE,FALSE,FALSE,193,4.34,clearance|new|bestseller,21-01-2022
+PRD-00337,UrbanCraft Rice Bag Lite,Groceries,Rice Bag,9.91,TRUE,78.7,95.7,4.8,47902.38,FALSE,FALSE,FALSE,29,2.85,fragile-handle,21-10-2021
+PRD-00528,Zenith Saree Pro,Apparel,Saree,0.44,TRUE,71.1,102.6,46.8,31905.21,FALSE,FALSE,FALSE,535,2.97,none,05-02-2021
+PRD-00353,Aravind Rice Bag,Groceries,Rice Bag,1.49,TRUE,156.9,101.2,114.9,154064.94,FALSE,FALSE,FALSE,216,3.54,eco|premium,19-01-2023
+PRD-00679,Meridian Motor Assembly 2024,Industrial,Motor Assembly,789.83,FALSE,84.3,14,97.8,110104.51,TRUE,TRUE,FALSE,140,4.82,none,26-12-2021
+PRD-00609,Tamira Vaccine Box 2024,Pharma,Vaccine Box,4.48,FALSE,75.7,105.9,71.9,167584.55,FALSE,TRUE,FALSE,202,4.65,eco,28-12-2022
+PRD-00067,Aravind Tablet Pro,Electronics,Tablet,1.05,FALSE,85.05000000000001,55.099999999999994,55.650000000000006,44607.21,FALSE,FALSE,FALSE,133,3.93,new|fragile-handle|premium,22-02-2021
+PRD-00604,Tamira Vaccine Box Lite,Pharma,Vaccine Box,4.61,TRUE,124.3,43.4,54,134230.2,TRUE,TRUE,TRUE,689,4.61,none,05-06-2022
+PRD-00595,Meridian Vaccine Box Classic,Pharma,Vaccine Box,3.55,FALSE,20.6,35.4,130.8,135321.56,TRUE,TRUE,FALSE,127,4.13,new,09-02-2021
+PRD-00401,Aravind Cooking Oil Max,Groceries,Cooking Oil,2.61,TRUE,151.9,81,54.9,129745.15,TRUE,FALSE,FALSE,0,4.99,clearance|eco|premium,14-08-2023
+PRD-00619,Vayu Medical Kit Classic,Pharma,Medical Kit,2.58,FALSE,29.7,107.3,145.3,52966.26,FALSE,TRUE,TRUE,490,4.37,none,20-02-2022
+PRD-00814,Kaveri Novel Pro,Books,Novel,3.31,FALSE,101,117.5,50.6,38563.97,TRUE,FALSE,FALSE,135,2.73,clearance,23-09-2022
+PRD-00603,UrbanCraft Vaccine Box,Pharma,Vaccine Box,3.73,FALSE,26.4,17.7,105.9,132799.16,TRUE,TRUE,TRUE,112,3.32,eco,17-07-2022
+PRD-00608,UrbanCraft Vaccine Box 2024,Pharma,Vaccine Box,4.93,TRUE,108.4,24,147.9,171334.53,TRUE,TRUE,FALSE,825,3.81,clearance,27-12-2022
+PRD-00674,Tamira Motor Assembly Lite,Industrial,Motor Assembly,949.03,FALSE,69.7,78.4,18.3,120985.15,FALSE,TRUE,FALSE,570,3.37,bestseller|clearance,22-09-2021
+PRD-00441,Zenith Running Shoes Classic,Apparel,Running Shoes,1.69,FALSE,80.6,94.5,19.6,46919.38,FALSE,FALSE,FALSE,94,3.42,new|eco,11-08-2021
+PRD-00300,UrbanCraft Recliner Lite,Furniture,Recliner,68.4,FALSE,52.5,67.2,82,180565.25,FALSE,FALSE,FALSE,67,2.95,bestseller|new|premium,02-11-2022
+PRD-00239,Tamira Study Table Lite,Furniture,Study Table,66.23,TRUE,123.1,89.5,129.5,14064.86,TRUE,FALSE,FALSE,751,4.05,premium|bestseller,30-04-2021
+PRD-00593,UrbanCraft Medical Kit Max,Pharma,Medical Kit,4.87,FALSE,18.8,56.9,109,160992.08,FALSE,TRUE,TRUE,722,4.53,premium,19-03-2021
+PRD-00606,Zenith Vaccine Box Lite,Pharma,Vaccine Box,4.25,TRUE,78,40.3,129.3,132475.69,TRUE,TRUE,FALSE,736,2.95,new,26-07-2021
+PRD-00250,Aravind Recliner Classic,Furniture,Recliner,110.18,FALSE,171,19.8,109.6,50342.41,FALSE,FALSE,FALSE,498,4.97,fragile-handle|premium|eco,02-06-2022
+PRD-00640,Meridian Motor Assembly Lite,Industrial,Motor Assembly,1808.69,FALSE,87.5,14.7,6,36455.16,FALSE,TRUE,FALSE,165,3.95,none,22-04-2022
+PRD-00787,Vayu Comic Set Classic,Books,Comic Set,0.56,FALSE,37.2,55.9,31.9,174039.74,FALSE,FALSE,FALSE,862,3.07,eco|new|bestseller,08-05-2022
+PRD-00183,Tamira Mixer Grinder Lite,Home Appliance,Mixer Grinder,43.54,FALSE,21,107,8.5,178286.4,TRUE,FALSE,FALSE,0,4.58,eco|clearance,29-04-2022
+PRD-00015,Zenith Smartphone Classic,Electronics,Smartphone,1.01,FALSE,168.3,115.1,65.7,18973.18,TRUE,FALSE,FALSE,552,3.27,premium,29-08-2023
+PRD-00443,Kaveri T-Shirt Classic,Apparel,T-Shirt,1.77,FALSE,19.4,6.3,108.5,91111.13,TRUE,FALSE,FALSE,580,4.39,none,13-12-2022
+PRD-00257,Zenith Bookshelf 2024,Furniture,Bookshelf,48.9,TRUE,19.3,62.5,148.6,169411.72,FALSE,FALSE,FALSE,584,2.75,premium,22-05-2023
+PRD-00813,UrbanCraft Comic Set Classic,Books,Comic Set,0.74,FALSE,134.6,48.5,66.4,38791.58,FALSE,FALSE,FALSE,46,3.19,new,27-10-2021
+PRD-00267,Aravind Office Chair Pro,Furniture,Office Chair,102.37,FALSE,25.2,55.5,61.9,94912.03,TRUE,FALSE,FALSE,487,3.97,fragile-handle,13-11-2023
+PRD-00012,Vayu Smartphone Pro,Electronics,Smartphone,1.55,FALSE,79.1,16.6,28.3,111145.04,TRUE,FALSE,FALSE,0,3.58,premium|bestseller|clearance,03-11-2022
+PRD-00064,Vayu Headphones Lite,Electronics,Headphones,0.8,FALSE,75.7,79.2,129.9,168614.51,TRUE,FALSE,FALSE,228,4.46,fragile-handle|bestseller|new,07-05-2023
+PRD-00095,Aravind Smartwatch Max,Electronics,Smartwatch,2.47,FALSE,108.8,47.3,128.5,177528.76,TRUE,FALSE,FALSE,505,3.53,premium|eco|bestseller,07-06-2022
+PRD-00801,Vayu Textbook Max,Books,Textbook,2.71,FALSE,136,75.2,24.8,154667.4,FALSE,FALSE,FALSE,247,4.91,premium,23-10-2022
+PRD-00560,Tamira Medical Kit Classic,Pharma,Medical Kit,2.03,FALSE,134.6,100.4,14.5,37731.69,FALSE,TRUE,FALSE,860,4.98,eco|fragile-handle,26-10-2021
+PRD-00179,Tamira Mixer Grinder,Home Appliance,Mixer Grinder,18.18,TRUE,146.7,6.9,44.3,1760.02,TRUE,FALSE,FALSE,260,3.56,none,12-02-2021
+PRD-00236,Zenith Study Table Classic,Furniture,Study Table,72.3,FALSE,9.6,119.2,43,164130.46,FALSE,FALSE,FALSE,634,4.1,none,27-03-2023
+PRD-00207,Vayu Recliner,Furniture,Recliner,84.29,FALSE,137.3,65.5,62,56969.27,FALSE,FALSE,FALSE,523,3.97,bestseller|premium,28-12-2022
+PRD-00263,Kaveri Recliner Lite,Furniture,Recliner,94.24,FALSE,45.8,69.3,78.2,128790.11,FALSE,FALSE,FALSE,674,3.5,bestseller|eco|new,22-08-2021
+PRD-00351,Nexon Cooking Oil 2024,Groceries,Cooking Oil,24.15,FALSE,135.4,44.1,137.6,4801.43,FALSE,FALSE,FALSE,881,3.55,none,08-09-2021
+PRD-00031,Zenith Headphones Max,Electronics,Headphones,2.88,TRUE,81.1,52.1,5.8,112873.5,TRUE,FALSE,FALSE,158,3.74,none,14-11-2023
+PRD-00208,Kaveri Recliner Max,Furniture,Recliner,23,FALSE,147.3,55.1,62.6,19154.07,FALSE,FALSE,FALSE,198,4.34,none,21-12-2022
+PRD-00176,Aravind Vacuum Cleaner Lite,Home Appliance,Vacuum Cleaner,42.86,TRUE,75.2,91.8,4.9,495.71,TRUE,FALSE,FALSE,553,4.88,premium,18-01-2022
+PRD-00738,Meridian Motor Assembly 2024,Industrial,Motor Assembly,2123.2,TRUE,49.8,34.9,61,47175.15,FALSE,TRUE,FALSE,518,4.06,eco|premium|bestseller,04-11-2020
+PRD-00125,UrbanCraft Vacuum Cleaner Max,Home Appliance,Vacuum Cleaner,9.36,TRUE,153.4,25.3,145.2,170222.46,TRUE,FALSE,FALSE,487,4.17,clearance|new|premium,24-08-2023
+PRD-00044,Aravind Tablet 2024,Electronics,Tablet,0.44,FALSE,99.1,8.4,66.2,21033.2,FALSE,FALSE,FALSE,247,4.38,new,28-01-2023
+PRD-00653,Meridian Motor Assembly Pro,Industrial,Motor Assembly,2724.13,FALSE,126.5,58.7,102.7,175821.51,TRUE,TRUE,FALSE,739,2.57,new,16-11-2021
+PRD-00307,UrbanCraft Bookshelf Lite,Furniture,Bookshelf,107.74,FALSE,124.6,76.3,57.9,94027.77,TRUE,FALSE,FALSE,39,4.67,eco,16-05-2022
+PRD-00807,Meridian Novel 2024,Books,Novel,2.385,FALSE,61.4,62.2,77.1,131927.47,FALSE,FALSE,FALSE,896,3.1,new|premium,14-07-2022
+PRD-00656,Vayu Steel Coil Classic,Industrial,Steel Coil,4122.85,TRUE,160.3,51.5,125.9,22265.13,TRUE,TRUE,FALSE,331,4.94,none,27-01-2022
+PRD-00451,Zenith Running Shoes,Apparel,Running Shoes,0.68,FALSE,154.5,98.4,13.7,55850.17,FALSE,FALSE,FALSE,885,3.71,premium|fragile-handle,19-07-2023
+PRD-00237,Zenith Study Table 2024,Furniture,Study Table,106.2,FALSE,165.8,119.3,69.3,91671.95,TRUE,FALSE,FALSE,329,2.73,bestseller|premium,30-10-2020
+PRD-00247,Vayu Study Table Lite,Furniture,Study Table,108.83,TRUE,58.4,12.5,123.3,142435.97,TRUE,FALSE,FALSE,582,2.83,bestseller,19-07-2021
+PRD-00468,Zenith Running Shoes 2024,Apparel,Running Shoes,0.57,FALSE,61.3,98.3,32.1,170181.4,FALSE,FALSE,FALSE,59,4.02,fragile-handle|bestseller|clearance,20-11-2020
+PRD-00357,UrbanCraft Dry Fruits Pro,Groceries,Dry Fruits,16.58,TRUE,108.1,65.9,75,38050.87,TRUE,FALSE,FALSE,281,3.74,clearance,06-01-2021
+PRD-00558,Nexon Vaccine Box,Pharma,Vaccine Box,3.71,FALSE,133.5,58.8,71.8,66145.07,TRUE,TRUE,TRUE,67,3.25,premium|clearance,16-08-2021
+PRD-00365,Zenith Cooking Oil Lite,Groceries,Cooking Oil,15.86,FALSE,38.5,15.6,67.7,103683.9,TRUE,FALSE,FALSE,0,2.53,clearance|bestseller|new,05-05-2021
+PRD-00670,UrbanCraft Motor Assembly Classic,Industrial,Motor Assembly,493.22,FALSE,106,58.4,2.2,33659.42,FALSE,TRUE,FALSE,551,3.36,bestseller|eco|premium,20-09-2020
+PRD-00011,UrbanCraft Laptop Pro,Electronics,Laptop,2.39,TRUE,57.7,118,142.3,98324.55,TRUE,FALSE,FALSE,470,3.2,bestseller|eco,09-10-2020
+PRD-00497,Kaveri Running Shoes Max,Apparel,Running Shoes,1.36,TRUE,37.5,67.1,81.1,40164.06,FALSE,FALSE,FALSE,875,3.78,bestseller|new,24-02-2022
+PRD-00319,Meridian Cooking Oil Pro,Groceries,Cooking Oil,4.55,TRUE,142.7,80.7,89.6,53273.18,FALSE,FALSE,FALSE,718,2.52,eco|new,01-02-2023
+PRD-00812,Tamira Comic Set Pro,Books,Comic Set,0.55,TRUE,54.7,94.1,126.2,75343.3,FALSE,FALSE,FALSE,58,4.59,eco,13-06-2021
+PRD-00331,Nexon Spice Pack Pro,Groceries,Spice Pack,14.94,TRUE,113.5,55.9,75.8,53888.11,FALSE,FALSE,FALSE,898,4.18,premium|new|eco,07-02-2021
+PRD-00278,Zenith Office Chair Lite,Furniture,Office Chair,69.82,TRUE,171.1,8.9,33.6,99542.91,FALSE,FALSE,FALSE,814,2.73,none,18-04-2023
+PRD-00489,Kaveri Jacket Classic,Apparel,Jacket,1.07,FALSE,169.8,119,119.6,107097.66,FALSE,FALSE,FALSE,799,3.17,none,20-04-2023
+PRD-00681,UrbanCraft Generator Unit,Industrial,Generator Unit,1393.25,TRUE,162,22.3,117.5,39536.53,FALSE,TRUE,FALSE,584,4.49,premium|bestseller|new,16-11-2020
+PRD-00268,Meridian Bookshelf Classic,Furniture,Bookshelf,13.96,TRUE,47,74.5,26.1,146914.94,TRUE,FALSE,FALSE,586,4.19,premium|eco,05-10-2022
+PRD-00521,UrbanCraft Jacket Max,Apparel,Jacket,0.76,FALSE,83.1,53.2,69.4,30479.65,TRUE,FALSE,FALSE,562,4.56,eco,21-03-2023
+PRD-00017,UrbanCraft Tablet,Electronics,Tablet,2.68,FALSE,177,28.3,93.9,50277.49,FALSE,FALSE,FALSE,549,2.71,new|eco,30-06-2022
+PRD-00616,UrbanCraft Medical Kit Lite,Pharma,Medical Kit,0.67,FALSE,132.1,18.8,55.7,153464.67,FALSE,TRUE,TRUE,828,3.68,eco|clearance|fragile-handle,21-06-2023
+PRD-00229,Meridian Bookshelf,Furniture,Bookshelf,46.44,FALSE,63,62.3,142.8,82001.4,FALSE,FALSE,FALSE,63,4.1,bestseller|eco|clearance,14-04-2022
+PRD-00171,Meridian Air Purifier Lite,Home Appliance,Air Purifier,5.42,TRUE,25.7,6.6,60.2,42095.77,FALSE,FALSE,FALSE,293,4.56,clearance|eco,09-04-2023
+PRD-00663,Tamira Motor Assembly Classic,Industrial,Motor Assembly,3607.75,FALSE,122.1,94.9,121.4,161333.3,TRUE,TRUE,FALSE,817,4.56,fragile-handle|new|clearance,07-10-2020
+PRD-00820,Vayu Textbook Classic,Books,Textbook,3.78,FALSE,162.2,94.2,45.6,118239.87,FALSE,FALSE,FALSE,252,3.8,eco|clearance|fragile-handle,15-05-2023
+PRD-00768,Kaveri Novel Lite,Books,Novel,1.3,TRUE,119.3,42.1,146.6,183340.25,TRUE,FALSE,FALSE,649,3.49,none,12-07-2021
+PRD-00032,UrbanCraft Laptop,Electronics,Laptop,2.71,FALSE,135.7,92.8,80.4,117616.26,FALSE,FALSE,FALSE,109,4.21,none,28-08-2021
+PRD-00059,Nexon Headphones Max,Electronics,Headphones,2.1849999999999996,FALSE,86.6,55.35,95.45,108736.94,FALSE,FALSE,FALSE,463,3.77,fragile-handle,19-10-2020
+PRD-00223,Vayu Office Chair,Furniture,Office Chair,110.71,FALSE,60.2,66,115.6,175821.33,FALSE,FALSE,FALSE,425,4.48,eco|premium|fragile-handle,28-03-2023
+PRD-00166,Tamira Mixer Grinder Max,Home Appliance,Mixer Grinder,25.18,FALSE,146.7,83.3,149.3,26617.47,TRUE,FALSE,FALSE,195,4.55,none,03-08-2021
+PRD-00626,Meridian Insulin Pack 2024,Pharma,Insulin Pack,1.82,TRUE,107.3,56.5,14.3,42131.43,FALSE,TRUE,TRUE,408,3.68,bestseller|new,30-10-2022
+PRD-00566,Nexon Medical Kit Pro,Pharma,Medical Kit,4.65,TRUE,11,43.3,9.2,173909.48,TRUE,TRUE,TRUE,137,2.96,eco|premium,26-10-2023
+PRD-00277,Zenith Study Table Max,Furniture,Study Table,29.66,FALSE,169.7,106.5,62.4,107889.86,FALSE,FALSE,FALSE,0,4.36,none,26-03-2021
+PRD-00601,Tamira Insulin Pack Classic,Pharma,Insulin Pack,1.3,FALSE,77.6,20.6,68,5228.33,TRUE,TRUE,FALSE,774,2.58,none,09-04-2021
+PRD-00569,Kaveri Vaccine Box Lite,Pharma,Vaccine Box,3.87,FALSE,57.5,29.7,137.6,163329.24,TRUE,TRUE,FALSE,823,4.3,fragile-handle|bestseller|clearance,24-06-2022
+PRD-00306,Aravind Recliner Lite,Furniture,Recliner,19.27,TRUE,26.1,102.9,149.9,180159.92,TRUE,FALSE,FALSE,72,3.71,none,17-05-2022
+PRD-00630,Aravind Insulin Pack 2024,Pharma,Insulin Pack,4.38,FALSE,120.5,52.6,100.5,114641.62,TRUE,TRUE,FALSE,75,4.71,new|fragile-handle|eco,16-06-2022
+PRD-00083,Tamira Headphones Lite,Electronics,Headphones,2.77,FALSE,29.6,89.7,130,31481.42,FALSE,FALSE,FALSE,0,4.9,fragile-handle,26-09-2023
+PRD-00030,Nexon Smartphone,Electronics,Smartphone,2.6,FALSE,147.7,85.9,118.6,54232.66,TRUE,FALSE,FALSE,489,3.45,fragile-handle,25-03-2022
+PRD-00227,Nexon Study Table Max,Furniture,Study Table,102.7,FALSE,134.4,57.9,102.7,66799.04,FALSE,FALSE,FALSE,289,4.75,new|premium,30-10-2022
+PRD-00097,Aravind Smartwatch,Electronics,Smartwatch,2.79,TRUE,80.7,89.3,98.7,88408.65,TRUE,FALSE,FALSE,171,2.7,fragile-handle|clearance,04-10-2022
+PRD-00055,Aravind Laptop Lite,Electronics,Laptop,1.56,TRUE,5.2,23.9,19.2,89629.74,TRUE,FALSE,FALSE,121,3.93,fragile-handle,11-04-2023
+PRD-00023,Tamira Smartphone 2024,Electronics,Smartphone,1.89,FALSE,45.2,62.3,132.1,30916.68,FALSE,FALSE,FALSE,616,3.73,fragile-handle,14-02-2021
+PRD-00707,Vayu Steel Coil 2024,Industrial,Steel Coil,3831.62,FALSE,170.8,49.7,126.6,41289.54,FALSE,TRUE,FALSE,369,4.03,clearance|fragile-handle|new,07-05-2023
+PRD-00836,UrbanCraft Textbook 2024,Books,Textbook,0.75,FALSE,176.1,118.5,17.3,181356.84,FALSE,FALSE,FALSE,801,2.6,eco,02-05-2023
+PRD-00623,Zenith Medical Kit,Pharma,Medical Kit,3.3,TRUE,100.2,57.9,136.6,38370.74,TRUE,TRUE,TRUE,479,2.87,bestseller|premium|new,06-12-2021
+PRD-00454,Aravind Jacket 2024,Apparel,Jacket,1.22,TRUE,15.8,17.5,32.9,144103.28,FALSE,FALSE,FALSE,434,3.55,eco|clearance,06-07-2023
+PRD-00735,Aravind Motor Assembly 2024,Industrial,Motor Assembly,2377.64,FALSE,124.7,77.8,65.7,145223.11,FALSE,TRUE,FALSE,738,3.63,fragile-handle|bestseller,02-12-2021
+PRD-00066,Meridian Smartwatch Max,Electronics,Smartwatch,1.95,FALSE,147.3,34,11.7,105578.06,FALSE,FALSE,FALSE,388,2.96,premium|clearance|bestseller,25-04-2023
+PRD-00511,Aravind Jacket 2024,Apparel,Jacket,0.63,TRUE,47.7,26.1,67.7,86174.72,FALSE,FALSE,FALSE,0,4.91,none,22-06-2023
+PRD-00634,Vayu Medical Kit Max,Pharma,Medical Kit,4.63,FALSE,100,54.6,60.8,146602.69,FALSE,TRUE,TRUE,543,4.46,bestseller|new|clearance,15-02-2021
+PRD-00432,Nexon Saree Classic,Apparel,Saree,0.24,FALSE,117.4,33,149,173337.48,TRUE,FALSE,FALSE,394,4.47,none,23-04-2023
+PRD-00274,Nexon Office Chair,Furniture,Office Chair,21.88,FALSE,58.5,110.3,62.6,97427.54,TRUE,FALSE,FALSE,80,3.61,eco|fragile-handle,10-08-2021
+PRD-00428,UrbanCraft Jacket 2024,Apparel,Jacket,0.76,FALSE,83.1,53.2,69.4,180689.11,TRUE,FALSE,FALSE,795,4.5,fragile-handle|bestseller|new,23-11-2023
+PRD-00487,UrbanCraft Jacket 2024,Apparel,Jacket,0.73,FALSE,79.2,6.8,99.9,32139.61,FALSE,FALSE,FALSE,273,3.17,new|premium|fragile-handle,07-06-2022
+PRD-00019,Vayu Smartphone 2024,Electronics,Smartphone,1.2,TRUE,67.7,13.7,147.3,165475.32,TRUE,FALSE,FALSE,673,4.29,new|clearance,17-04-2022
+PRD-00662,Meridian Steel Coil Lite,Industrial,Steel Coil,3006.67,FALSE,96.69999999999999,52.7,99.85,161611.01,FALSE,TRUE,FALSE,218,4.47,new|clearance,13-03-2023
+PRD-00584,Vayu Vaccine Box Lite,Pharma,Vaccine Box,4.4,FALSE,70.3,27.9,61.7,66264.04,TRUE,TRUE,TRUE,712,3.47,none,28-11-2020
+PRD-00096,Nexon Headphones 2024,Electronics,Headphones,2.28,FALSE,111.6,10.4,119,26065.79,FALSE,FALSE,FALSE,809,4.56,premium|fragile-handle,17-11-2021
+PRD-00552,UrbanCraft Vaccine Box Pro,Pharma,Vaccine Box,3.84,FALSE,37.6,102.4,103.6,4348.98,FALSE,TRUE,TRUE,430,4.28,new|premium,06-04-2021
+PRD-00148,Meridian Mixer Grinder Classic,Home Appliance,Mixer Grinder,34.25,FALSE,167.1,82,45.8,177701.38,TRUE,FALSE,FALSE,669,2.95,eco|premium|new,18-10-2020
+PRD-00414,Aravind Spice Pack,Groceries,Spice Pack,19.46,TRUE,62,11.1,39.2,147996.85,FALSE,FALSE,FALSE,313,3.39,premium|eco,01-02-2021
+PRD-00617,Nexon Medical Kit Lite,Pharma,Medical Kit,2.3,TRUE,131.8,97.7,96.1,186989.71,TRUE,TRUE,TRUE,802,4.66,eco|new|fragile-handle,11-04-2023
+PRD-00034,Kaveri Headphones,Electronics,Headphones,2.08,FALSE,46.9,58.6,40.4,147219.72,TRUE,FALSE,FALSE,766,4.78,bestseller|clearance|premium,31-12-2020
+PRD-00837,UrbanCraft Novel Classic,Books,Novel,1.33,FALSE,50.7,62.2,25.5,113311.8,FALSE,FALSE,FALSE,880,4.97,bestseller,28-09-2021
+PRD-00159,Tamira Mixer Grinder Pro,Home Appliance,Mixer Grinder,14.02,TRUE,107.3,37.8,8.2,73081.74,TRUE,FALSE,FALSE,840,2.63,clearance|eco|new,07-09-2021
+PRD-00269,UrbanCraft Recliner Classic,Furniture,Recliner,110.53,FALSE,153.7,74.3,9.4,6593.42,FALSE,FALSE,FALSE,237,3.54,none,18-08-2021
+PRD-00291,Vayu Study Table Classic,Furniture,Study Table,60.69,TRUE,133.9,22.8,102.4,23510.53,FALSE,FALSE,FALSE,794,4.5,eco,18-03-2022
+PRD-00832,Tamira Novel,Books,Novel,2.83,FALSE,56.1,92.7,96.9,16538.92,TRUE,FALSE,FALSE,781,4.08,none,19-02-2022
+PRD-00693,Nexon Generator Unit 2024,Industrial,Generator Unit,2087.64,FALSE,91.9,107.6,18.6,31047.81,FALSE,TRUE,FALSE,774,3.83,new|bestseller,29-10-2023
+PRD-00789,Meridian Textbook Max,Books,Textbook,2.08,FALSE,86.6,19.4,89.2,41945.86,TRUE,FALSE,FALSE,266,2.51,clearance|new,04-03-2023
+PRD-00826,Meridian Comic Set Max,Books,Comic Set,3.59,FALSE,116.5,18.4,43.2,114929.74,FALSE,FALSE,FALSE,76,3.46,premium|eco|clearance,25-09-2022
+PRD-00140,Aravind Microwave 2024,Home Appliance,Microwave,8.11,FALSE,118.4,58.8,104.3,73527.12,TRUE,FALSE,FALSE,518,4.96,new,17-12-2022
+PRD-00456,Vayu Saree Pro,Apparel,Saree,1.98,TRUE,19.1,88.8,116.4,91356.41,TRUE,FALSE,FALSE,592,3.1,fragile-handle|new|bestseller,09-05-2021
+PRD-00485,Meridian T-Shirt Lite,Apparel,T-Shirt,1,FALSE,17.3,33.8,147.4,88335.11,TRUE,FALSE,FALSE,853,4.66,clearance,24-07-2021
+PRD-00764,Tamira Textbook Classic,Books,Textbook,3.83,FALSE,9.1,30.5,91.4,133902.08,FALSE,FALSE,FALSE,34,3.8,premium,02-09-2021
+PRD-00092,Tamira Tablet Max,Electronics,Tablet,1.05,FALSE,85.05000000000001,55.099999999999994,55.650000000000006,95970.41,FALSE,FALSE,FALSE,301,4.11,premium|new|bestseller,25-08-2022
+PRD-00392,Meridian Cooking Oil Classic,Groceries,Cooking Oil,22.46,TRUE,18,89.6,128.1,55668.53,TRUE,FALSE,FALSE,216,4.84,bestseller,22-05-2022
+PRD-00753,Kaveri Novel Pro,Books,Novel,3.13,TRUE,157.4,83.5,64,134764.98,FALSE,FALSE,FALSE,316,4.44,bestseller,19-02-2021
+PRD-00817,Vayu Textbook Classic,Books,Textbook,0.86,FALSE,157.7,82.2,8.5,100821.82,TRUE,FALSE,FALSE,133,3.27,eco,26-04-2022
+PRD-00155,Aravind Air Purifier Max,Home Appliance,Air Purifier,14.86,TRUE,21.5,98.4,50.1,50202.86,FALSE,FALSE,FALSE,7,3.82,clearance,02-10-2023
+PRD-00539,Tamira Vaccine Box Max,Pharma,Vaccine Box,4.8,FALSE,102.8,58.1,101.2,163905.14,TRUE,TRUE,TRUE,247,2.79,none,15-09-2023
+PRD-00754,Kaveri Textbook,Books,Textbook,1.5,FALSE,96.2,19.7,34,120030.43,FALSE,FALSE,FALSE,378,4.04,bestseller|clearance,04-04-2021
+PRD-00580,Tamira Vaccine Box Max,Pharma,Vaccine Box,4.16,FALSE,63.3,78.1,84.7,58280.82,TRUE,TRUE,FALSE,529,3.46,none,29-01-2022
+PRD-00302,Kaveri Recliner Classic,Furniture,Recliner,88.93,FALSE,59.4,22.6,9.3,31228.86,FALSE,FALSE,FALSE,825,4.69,none,12-04-2023
+PRD-00299,Nexon Office Chair Max,Furniture,Office Chair,107.28,FALSE,28.8,59.6,133.2,109228.19,FALSE,FALSE,FALSE,389,3.2,none,08-07-2021
+PRD-00049,Aravind Headphones Pro,Electronics,Headphones,1,TRUE,121.4,67.7,91.9,4960.93,TRUE,FALSE,FALSE,88,3.96,clearance,08-04-2023
+PRD-00344,Kaveri Cooking Oil 2024,Groceries,Cooking Oil,2.88,FALSE,31.4,86.4,69.2,154065.62,FALSE,FALSE,FALSE,838,4.37,none,01-06-2022
+PRD-00448,Kaveri Jacket Pro,Apparel,Jacket,1.38,FALSE,147.4,64,149.1,133396.31,FALSE,FALSE,FALSE,504,4.03,new,17-03-2023
+PRD-00248,Tamira Office Chair 2024,Furniture,Office Chair,18.05,TRUE,9,56,13.8,139157.49,FALSE,FALSE,FALSE,830,4.7,clearance,27-02-2021
+PRD-00104,Nexon Headphones Lite,Electronics,Headphones,2.86,FALSE,87.2,42.9,118.8,32104.77,TRUE,FALSE,FALSE,673,3.12,premium|clearance,25-12-2022
+PRD-00597,Meridian Vaccine Box Max,Pharma,Vaccine Box,4.24,TRUE,139,21.2,70.3,182727.61,TRUE,TRUE,TRUE,555,2.67,bestseller,20-02-2022
+PRD-00238,UrbanCraft Study Table,Furniture,Study Table,22.96,FALSE,24.6,24.2,124.4,145960.99,TRUE,FALSE,FALSE,782,4.58,eco|fragile-handle|new,30-07-2022
+PRD-00324,Meridian Spice Pack 2024,Groceries,Spice Pack,7.75,TRUE,97.5,10.3,140.1,181258.73,FALSE,FALSE,FALSE,659,2.91,bestseller|eco|premium,17-09-2021
+PRD-00334,Nexon Dry Fruits Pro,Groceries,Dry Fruits,22.42,TRUE,36.4,30.1,4.5,70455.15,FALSE,FALSE,FALSE,892,4.37,none,24-07-2022
+PRD-00333,Zenith Dry Fruits Lite,Groceries,Dry Fruits,24.35,TRUE,161,79.3,79.8,118987.09,FALSE,FALSE,FALSE,397,3.76,fragile-handle,26-09-2021
+PRD-00431,Kaveri Running Shoes,Apparel,Running Shoes,0.83,FALSE,105.1,111.2,40.2,161494.04,TRUE,FALSE,FALSE,150,4.23,eco|premium,02-10-2022
+PRD-00157,Meridian Air Purifier,Home Appliance,Air Purifier,40.13,FALSE,60.4,79.5,87.9,147136.27,TRUE,FALSE,FALSE,590,3.61,none,15-02-2023
+PRD-00688,UrbanCraft Steel Coil,Industrial,Steel Coil,3859.56,FALSE,45.4,97.7,134.6,133019.85,FALSE,TRUE,FALSE,154,3.12,new,14-05-2022
+PRD-00722,Zenith Steel Coil Max,Industrial,Steel Coil,2207.22,TRUE,96.69999999999999,52.7,99.85,102293.53,FALSE,TRUE,FALSE,66,2.54,premium,17-11-2021
+PRD-00415,Tamira Dry Fruits Pro,Groceries,Dry Fruits,4.21,FALSE,100.6,34.6,137,111424.17,TRUE,FALSE,FALSE,711,3.26,premium|fragile-handle,23-02-2023
+PRD-00712,Aravind Motor Assembly,Industrial,Motor Assembly,4393.07,TRUE,106,67.5,81.6,60433.18,TRUE,TRUE,FALSE,852,4.41,premium,13-02-2023
+PRD-00219,Nexon Bookshelf Lite,Furniture,Bookshelf,37.85,FALSE,141.8,103.4,26.9,47705.75,TRUE,FALSE,FALSE,647,3.51,none,31-05-2022
+PRD-00576,UrbanCraft Insulin Pack Lite,Pharma,Insulin Pack,1.86,FALSE,60.8,36.4,115.6,177052.89,FALSE,TRUE,FALSE,547,2.87,bestseller,30-05-2021
+PRD-00321,Zenith Cooking Oil Max,Groceries,Cooking Oil,12.03,TRUE,149.7,64,51.6,73654.38,TRUE,FALSE,FALSE,617,4.32,clearance,06-11-2020
+PRD-00043,Aravind Laptop Classic,Electronics,Laptop,1.42,FALSE,37.8,30.2,145.5,178023.72,FALSE,FALSE,FALSE,418,2.68,bestseller,08-08-2021
+PRD-00483,Kaveri Saree Pro,Apparel,Saree,1.12,FALSE,87.8,18.7,106,85424.02,FALSE,FALSE,FALSE,693,2.72,none,05-07-2023
+PRD-00226,Meridian Recliner Lite,Furniture,Recliner,13.16,FALSE,45,115.8,138.9,89328.86,FALSE,FALSE,FALSE,766,4.78,new|clearance,16-06-2021
+PRD-00308,Nexon Recliner Lite,Furniture,Recliner,110.32,FALSE,112,8.7,18.2,166575.1,FALSE,FALSE,FALSE,364,4.59,eco|new|clearance,01-11-2022
+PRD-00078,Meridian Smartphone Max,Electronics,Smartphone,2.75,TRUE,98.4,84.3,19.9,63839.02,TRUE,FALSE,FALSE,472,4.52,premium|eco,09-06-2021
+PRD-00122,Nexon Microwave Classic,Home Appliance,Microwave,9.28,FALSE,175.4,25.2,45.8,134106.61,FALSE,FALSE,FALSE,891,2.73,new|premium|bestseller,03-12-2022
+PRD-00439,UrbanCraft Saree Classic,Apparel,Saree,0.45,FALSE,106.4,61.3,56.6,33305.54,FALSE,FALSE,FALSE,452,2.88,none,25-08-2023
+PRD-00102,UrbanCraft Tablet Lite,Electronics,Tablet,0.96,FALSE,10.6,99.3,138.2,26805.33,TRUE,FALSE,FALSE,544,3.59,clearance|new|fragile-handle,10-02-2023
+PRD-00706,Nexon Motor Assembly,Industrial,Motor Assembly,259.92,TRUE,138.9,16.6,94.7,150843.67,FALSE,TRUE,FALSE,301,2.7,new|eco,23-11-2021
+PRD-00105,Zenith Smartwatch 2024,Electronics,Smartwatch,0.96,FALSE,160.5,21.5,11,6066.35,TRUE,FALSE,FALSE,605,4.44,none,25-12-2021
+PRD-00478,Aravind Running Shoes,Apparel,Running Shoes,0.62,FALSE,64.9,97.3,52.3,112176.88,FALSE,FALSE,FALSE,780,3.26,none,29-05-2023
+PRD-00548,UrbanCraft Vaccine Box Pro,Pharma,Vaccine Box,4.47,TRUE,137.4,54.8,69,9503.8,TRUE,TRUE,TRUE,793,4.45,none,06-04-2023
+PRD-00303,UrbanCraft Office Chair Pro,Furniture,Office Chair,65.86,FALSE,179,7.7,141.7,175709.88,TRUE,FALSE,FALSE,341,4.65,none,29-03-2021
+PRD-00188,Meridian Microwave Classic,Home Appliance,Microwave,21.869999999999997,FALSE,102,57.9,94.9,142603.34,TRUE,FALSE,FALSE,528,3.2,fragile-handle,30-12-2021
+PRD-00275,Kaveri Recliner Lite,Furniture,Recliner,106.66,FALSE,78.6,48.5,110.7,117282.39,FALSE,FALSE,FALSE,739,2.74,none,23-08-2022
+PRD-00771,Meridian Textbook,Books,Textbook,3.82,FALSE,81.5,105.1,104.6,107736.85,TRUE,FALSE,FALSE,513,4.34,fragile-handle,21-09-2020
+PRD-00509,Nexon Jacket Classic,Apparel,Jacket,1.3,TRUE,77.1,105.7,31.8,186229.4,FALSE,FALSE,FALSE,0,3.94,none,15-01-2022
+PRD-00740,Zenith Motor Assembly 2024,Industrial,Motor Assembly,758.38,TRUE,131.5,95.7,31.1,147393.44,TRUE,TRUE,FALSE,0,4.19,fragile-handle|clearance,08-10-2022
+PRD-00246,Vayu Office Chair 2024,Furniture,Office Chair,13.13,TRUE,112.2,42.5,31.9,33276.07,TRUE,FALSE,FALSE,672,3.34,fragile-handle|clearance|eco,13-02-2021
+PRD-00782,Kaveri Textbook,Books,Textbook,0.66,FALSE,146.4,6.8,127.7,107127.14,FALSE,FALSE,FALSE,185,4.55,eco|bestseller,16-09-2023
+PRD-00543,Tamira Insulin Pack Lite,Pharma,Insulin Pack,4.71,TRUE,26.7,108,66,92089.25,TRUE,TRUE,FALSE,550,2.92,none,20-08-2023
+PRD-00180,Zenith Air Purifier Pro,Home Appliance,Air Purifier,30.68,TRUE,60.4,77.7,134.4,168856.21,FALSE,FALSE,FALSE,393,2.73,none,21-03-2021
+PRD-00501,Vayu Running Shoes 2024,Apparel,Running Shoes,0.24,TRUE,77.1,52.2,40.1,73865.27,FALSE,FALSE,FALSE,220,3.57,none,07-04-2022
+PRD-00589,Kaveri Vaccine Box 2024,Pharma,Vaccine Box,4.91,FALSE,111.9,9.4,59.5,129184.67,FALSE,TRUE,FALSE,473,2.89,premium,13-06-2022
+PRD-00362,Zenith Spice Pack 2024,Groceries,Spice Pack,8.76,TRUE,116.2,55.9,93.8,169016.21,FALSE,FALSE,FALSE,20,3.93,eco,14-02-2021
+PRD-00182,Aravind Mixer Grinder Max,Home Appliance,Mixer Grinder,24.35,FALSE,178.3,87.5,124.7,66244.13,TRUE,FALSE,FALSE,639,4.99,eco|fragile-handle,19-08-2021
+PRD-00084,Meridian Headphones Lite,Electronics,Headphones,0.71,FALSE,114.2,31.5,13.5,173946.03,TRUE,FALSE,FALSE,654,3.1,eco|fragile-handle,04-03-2021
+PRD-00367,Tamira Spice Pack 2024,Groceries,Spice Pack,15.2,FALSE,137,104.3,78.1,141519.77,FALSE,FALSE,FALSE,204,2.67,bestseller|eco|clearance,06-09-2022
+PRD-00699,Nexon Motor Assembly Max,Industrial,Motor Assembly,2413.3149999999996,FALSE,106,67.5,81.6,157382.41,TRUE,TRUE,FALSE,738,3.51,fragile-handle,06-09-2023
+PRD-00549,Meridian Insulin Pack Max,Pharma,Insulin Pack,1.98,FALSE,74.19999999999999,54.55,79.35,96470.75,FALSE,TRUE,FALSE,317,2.69,fragile-handle|premium|clearance,22-03-2021
+PRD-00721,Vayu Generator Unit 2024,Industrial,Generator Unit,4022.55,FALSE,21,51.5,134.7,4088.25,FALSE,TRUE,FALSE,614,2.73,none,24-03-2022
+PRD-00169,Meridian Mixer Grinder Max,Home Appliance,Mixer Grinder,21.81,TRUE,94.6,44.2,148.2,116533.72,TRUE,FALSE,FALSE,703,2.76,none,16-11-2022
+PRD-00206,Vayu Recliner 2024,Furniture,Recliner,94.93,TRUE,57.2,103.2,40.6,59720.89,FALSE,FALSE,FALSE,280,4.49,clearance,30-11-2023
+PRD-00117,Zenith Mixer Grinder Lite,Home Appliance,Mixer Grinder,20.68,TRUE,58,75.7,124.6,141556.14,TRUE,FALSE,FALSE,666,4.27,bestseller,01-10-2023
+PRD-00124,Zenith Air Purifier Pro,Home Appliance,Air Purifier,23.305,FALSE,60.4,79.5,87.9,50827.8,TRUE,FALSE,FALSE,382,3.2,eco|clearance|premium,08-11-2021
+PRD-00057,Vayu Smartwatch Max,Electronics,Smartwatch,1.51,FALSE,100.6,92,116.8,186560.24,TRUE,FALSE,FALSE,187,2.61,clearance|new|premium,28-04-2021
+PRD-00338,Kaveri Cooking Oil Pro,Groceries,Cooking Oil,14.47,TRUE,6.6,65.4,45.6,101071.78,FALSE,FALSE,FALSE,304,4.72,none,19-10-2022
+PRD-00089,Aravind Smartphone 2024,Electronics,Smartphone,0.69,FALSE,124.1,106.2,123.8,565.73,FALSE,FALSE,FALSE,200,2.81,none,14-10-2023
+PRD-00364,Zenith Rice Bag Classic,Groceries,Rice Bag,16.96,TRUE,25.6,55.3,12.5,93007.02,TRUE,FALSE,FALSE,608,3.11,none,27-06-2022
+PRD-00249,Vayu Study Table Classic,Furniture,Study Table,66.23,FALSE,110.4,63,102.3,183252.8,FALSE,FALSE,FALSE,18,4.14,new|clearance,13-09-2023
+PRD-00288,Aravind Bookshelf Max,Furniture,Bookshelf,111.83,FALSE,91.3,24.5,3,69997.61,TRUE,FALSE,FALSE,55,2.66,premium|fragile-handle,30-10-2020
+PRD-00335,UrbanCraft Cooking Oil Lite,Groceries,Cooking Oil,19.7,FALSE,104.6,71.7,122.2,42988.08,FALSE,FALSE,FALSE,113,4.19,bestseller|eco|fragile-handle,27-09-2022
+PRD-00002,Aravind Headphones,Electronics,Headphones,2.1849999999999996,FALSE,86.6,55.35,95.45,22634.25,FALSE,FALSE,FALSE,291,4.94,premium,15-03-2021
+PRD-00544,Meridian Insulin Pack Pro,Pharma,Insulin Pack,1.96,FALSE,177,102.5,24.1,1873.5,TRUE,TRUE,FALSE,829,3.87,fragile-handle,21-02-2023
+PRD-00264,Nexon Study Table,Furniture,Study Table,23.97,FALSE,44.6,45.1,41.6,162847.28,FALSE,FALSE,FALSE,383,2.81,clearance|bestseller,27-03-2022
+PRD-00646,UrbanCraft Steel Coil Max,Industrial,Steel Coil,3751.57,FALSE,27.6,93.1,72.2,30628.78,TRUE,TRUE,FALSE,879,2.61,clearance,03-06-2022
+PRD-00405,Meridian Spice Pack Pro,Groceries,Spice Pack,14.94,TRUE,100.2,29.1,75.8,20481.02,FALSE,FALSE,FALSE,44,2.62,eco|new|clearance,09-11-2021
+PRD-00174,Zenith Vacuum Cleaner,Home Appliance,Vacuum Cleaner,14.84,TRUE,177.1,6.6,108.3,63762,TRUE,FALSE,FALSE,256,2.74,new,03-02-2023
+PRD-00547,Nexon Medical Kit Lite,Pharma,Medical Kit,0.31,TRUE,45.6,7.8,5.9,132127.43,TRUE,TRUE,TRUE,348,4.87,none,06-09-2021
+PRD-00339,Meridian Dry Fruits Classic,Groceries,Dry Fruits,6.36,FALSE,8.5,91.3,9.4,57241.18,FALSE,FALSE,FALSE,67,2.91,premium|bestseller,08-05-2021
+PRD-00318,Tamira Cooking Oil,Groceries,Cooking Oil,18.59,TRUE,166.3,22.3,112.3,150894.97,FALSE,FALSE,FALSE,532,4.72,none,18-05-2023
+PRD-00610,Kaveri Vaccine Box Classic,Pharma,Vaccine Box,0.48,FALSE,10.2,84.5,76.2,109670.83,TRUE,TRUE,FALSE,98,3.71,none,16-10-2021
+PRD-00199,Aravind Mixer Grinder Lite,Home Appliance,Mixer Grinder,16.22,FALSE,171.3,60,27.9,6337.3,TRUE,FALSE,FALSE,601,2.54,none,15-05-2022
+PRD-00260,Nexon Bookshelf Pro,Furniture,Bookshelf,108.47,TRUE,120.7,104,16.3,11407.19,TRUE,FALSE,FALSE,754,4.47,premium,20-07-2023
+PRD-00025,Kaveri Smartphone Pro,Electronics,Smartphone,1.8250000000000002,FALSE,98.4,65.8,110.8,113836.79,FALSE,FALSE,FALSE,264,4.86,premium,04-09-2021
+PRD-00773,Meridian Textbook Classic,Books,Textbook,3.84,FALSE,61.8,22.3,21,93702.29,FALSE,FALSE,FALSE,95,2.52,premium|eco,19-05-2022
+PRD-00516,Vayu Saree Classic,Apparel,Saree,1.85,FALSE,19.4,11.6,45.6,62994.72,TRUE,FALSE,FALSE,141,2.95,eco|new,18-03-2023
+PRD-00127,Aravind Air Purifier 2024,Home Appliance,Air Purifier,28.69,FALSE,119.7,100,124,71984.98,TRUE,FALSE,FALSE,0,3.8,premium|fragile-handle,13-06-2022
+PRD-00158,Nexon Air Purifier Classic,Home Appliance,Air Purifier,11.27,FALSE,46.9,114.2,127.1,54461.13,TRUE,FALSE,FALSE,552,4.81,none,05-02-2023
+PRD-00255,Vayu Bookshelf Lite,Furniture,Bookshelf,19.79,FALSE,93.1,80.3,20.6,139052.6,TRUE,FALSE,FALSE,681,2.59,new,25-06-2023
+PRD-00749,Nexon Textbook Max,Books,Textbook,2.36,FALSE,88.6,61,143.3,85061.79,FALSE,FALSE,FALSE,504,2.76,none,30-09-2022
+PRD-00342,UrbanCraft Dry Fruits Pro,Groceries,Dry Fruits,9.68,FALSE,114,116.2,69.7,125927.68,TRUE,FALSE,FALSE,577,2.72,none,22-09-2020
+PRD-00463,Aravind Jacket Max,Apparel,Jacket,0.35,FALSE,83.1,82.3,142.2,145135.15,TRUE,FALSE,FALSE,14,4.26,fragile-handle|eco,01-08-2023
+PRD-00625,Meridian Vaccine Box 2024,Pharma,Vaccine Box,4.38,FALSE,150.5,105.9,64.1,123080.52,TRUE,TRUE,TRUE,856,3.12,eco|premium|clearance,09-10-2020
+PRD-00554,Zenith Vaccine Box 2024,Pharma,Vaccine Box,0.33,FALSE,64.4,6.1,107.2,49523.44,FALSE,TRUE,TRUE,884,2.81,eco|bestseller|premium,20-09-2022
+PRD-00719,Kaveri Steel Coil,Industrial,Steel Coil,1732.29,TRUE,33.8,21.2,95.6,146576.42,TRUE,TRUE,FALSE,486,3.76,fragile-handle|eco|bestseller,22-08-2022
+PRD-00649,Meridian Steel Coil Lite,Industrial,Steel Coil,2578.48,FALSE,8.3,27,83.3,72771.91,FALSE,TRUE,FALSE,653,4.81,new|clearance,25-10-2021
+PRD-00650,UrbanCraft Generator Unit,Industrial,Generator Unit,3629.47,FALSE,98.7,67.1,126.7,177968.18,FALSE,TRUE,FALSE,471,3.62,eco|bestseller,20-07-2022
+PRD-00446,Zenith Jacket,Apparel,Jacket,1.7,TRUE,122.7,118.1,140.8,83934.69,TRUE,FALSE,FALSE,736,3.98,eco,25-08-2022
+PRD-00328,Nexon Rice Bag Lite,Groceries,Rice Bag,9.95,TRUE,103.8,113.5,73.6,137120.06,TRUE,FALSE,FALSE,819,3.5,clearance|bestseller|fragile-handle,12-06-2022
+PRD-00293,Kaveri Recliner Max,Furniture,Recliner,14.73,TRUE,66.5,71,113.8,91865.75,FALSE,FALSE,FALSE,27,4.1,new|premium|clearance,24-06-2023
+PRD-00700,UrbanCraft Generator Unit 2024,Industrial,Generator Unit,1688.25,FALSE,105,69.9,64.5,169917.32,FALSE,TRUE,FALSE,894,4.31,eco,18-02-2021
+PRD-00526,UrbanCraft T-Shirt Lite,Apparel,T-Shirt,1.12,FALSE,81.7,48.6,92.6,59185.05,TRUE,FALSE,FALSE,669,3.77,none,02-10-2022
+PRD-00075,UrbanCraft Tablet 2024,Electronics,Tablet,1.05,TRUE,155.8,55.4,3.1,167112.32,TRUE,FALSE,FALSE,58,4.49,premium,12-04-2023
+PRD-00723,Nexon Generator Unit Classic,Industrial,Generator Unit,2385.01,FALSE,82.4,67.1,79.7,10393.73,FALSE,TRUE,FALSE,698,4.33,fragile-handle|bestseller,28-09-2021
+PRD-00244,Meridian Bookshelf Classic,Furniture,Bookshelf,34.61,FALSE,83.4,13.6,119,106715.31,TRUE,FALSE,FALSE,488,3.48,new|fragile-handle,09-06-2023
+PRD-00486,Zenith Saree Classic,Apparel,Saree,1.59,TRUE,65.1,103.8,11.8,25223.92,FALSE,FALSE,FALSE,745,4.5,new|clearance,04-01-2021
+PRD-00253,UrbanCraft Study Table Pro,Furniture,Study Table,36.89,FALSE,104.9,40.2,72.4,51338.16,FALSE,FALSE,FALSE,662,3.83,premium|bestseller|clearance,25-10-2021
+PRD-00262,Vayu Bookshelf Classic,Furniture,Bookshelf,50,FALSE,106.5,59.7,142.6,32666.68,FALSE,FALSE,FALSE,278,4,bestseller,18-11-2020
+PRD-00399,Zenith Rice Bag Lite,Groceries,Rice Bag,24.58,FALSE,57.8,81.8,129.9,182483.81,FALSE,FALSE,FALSE,823,4.07,premium|fragile-handle|clearance,02-10-2023
+PRD-00512,Meridian T-Shirt Pro,Apparel,T-Shirt,1.47,FALSE,148.3,101.5,103,174466.68,FALSE,FALSE,FALSE,660,4.53,none,17-08-2023
+PRD-00527,Aravind T-Shirt Pro,Apparel,T-Shirt,1.12,FALSE,81.7,48.6,92.6,185769.96,FALSE,FALSE,FALSE,533,4.31,clearance|premium|eco,21-04-2021
+PRD-00720,Kaveri Generator Unit 2024,Industrial,Generator Unit,2957.41,FALSE,82.4,11,108.2,154011.68,FALSE,TRUE,FALSE,269,3.41,clearance|new,06-07-2022
+PRD-00108,Tamira Smartwatch Classic,Electronics,Smartwatch,2.15,FALSE,80.8,108.1,131.3,144051.49,FALSE,FALSE,FALSE,450,3.03,new,22-08-2023
+PRD-00442,Aravind Saree Lite,Apparel,Saree,1.2,TRUE,135.9,37,7.5,21390.81,FALSE,FALSE,FALSE,717,4.57,new|clearance|eco,27-03-2022
+PRD-00048,Vayu Smartwatch,Electronics,Smartwatch,1.63,FALSE,75.7,40.4,103.3,132141.44,TRUE,FALSE,FALSE,126,4.92,eco|clearance|bestseller,12-04-2021
+PRD-00074,Vayu Headphones Lite,Electronics,Headphones,1.02,FALSE,71.1,62.2,10.5,71158.42,TRUE,FALSE,FALSE,255,3.75,none,17-12-2021
+PRD-00137,Zenith Vacuum Cleaner Max,Home Appliance,Vacuum Cleaner,26.47,FALSE,96.3,67.4,37.4,171985.46,FALSE,FALSE,FALSE,744,2.71,new,30-04-2022
+PRD-00085,Vayu Tablet Pro,Electronics,Tablet,2.29,FALSE,65.1,10.6,143.4,46235.94,TRUE,FALSE,FALSE,900,3.44,new|eco|fragile-handle,28-02-2023
+PRD-00276,Nexon Office Chair Classic,Furniture,Office Chair,53.44,TRUE,127.4,57.6,40.3,58103.94,FALSE,FALSE,FALSE,528,3.04,fragile-handle,27-05-2022
+PRD-00366,Zenith Cooking Oil 2024,Groceries,Cooking Oil,13.88,TRUE,18.9,99.1,65.6,18897.96,TRUE,FALSE,FALSE,896,2.56,fragile-handle|bestseller|clearance,23-05-2023
+PRD-00518,Kaveri Jacket Pro,Apparel,Jacket,1.23,TRUE,149.4,21.4,94.2,36592.39,FALSE,FALSE,FALSE,587,3.77,none,14-12-2022
+PRD-00381,Nexon Dry Fruits,Groceries,Dry Fruits,20.25,TRUE,40.2,82.8,83.6,123895.53,FALSE,FALSE,FALSE,716,3.11,none,20-06-2023
+PRD-00343,Meridian Cooking Oil Pro,Groceries,Cooking Oil,11.29,TRUE,132.5,89.1,56.7,128325.16,FALSE,FALSE,FALSE,870,3.67,premium,18-07-2023
+PRD-00591,Zenith Vaccine Box Pro,Pharma,Vaccine Box,2.93,TRUE,62.3,87.2,70.6,121992.46,TRUE,TRUE,TRUE,860,2.93,bestseller|new|fragile-handle,17-10-2023
+PRD-00225,Meridian Recliner Lite,Furniture,Recliner,60.39,FALSE,115.6,48.2,115.8,177140.24,FALSE,FALSE,FALSE,516,3.14,eco|fragile-handle,10-06-2022
+PRD-00815,Kaveri Comic Set Max,Books,Comic Set,3.53,FALSE,26.2,53.4,40.3,41063.11,TRUE,FALSE,FALSE,536,3.61,bestseller|eco|fragile-handle,30-01-2023
+PRD-00150,Zenith Mixer Grinder Lite,Home Appliance,Mixer Grinder,19.72,FALSE,155.5,48.7,93.1,124356.27,FALSE,FALSE,FALSE,86,3.8,none,07-05-2022
+PRD-00599,Vayu Insulin Pack,Pharma,Insulin Pack,1.32,FALSE,175.6,7.8,7.6,1852.53,TRUE,TRUE,TRUE,56,2.86,clearance,27-07-2022
+PRD-00056,Meridian Smartphone,Electronics,Smartphone,2.29,FALSE,50.9,48.6,80.2,81944.17,FALSE,FALSE,FALSE,754,4,bestseller|new|premium,14-06-2021
+PRD-00215,Aravind Recliner Lite,Furniture,Recliner,116.96,FALSE,132.3,93.6,133.2,142606.23,TRUE,FALSE,FALSE,837,4.27,eco|new|premium,15-07-2022
+PRD-00389,Nexon Dry Fruits Max,Groceries,Dry Fruits,16.58,TRUE,108.1,65.9,75,38416.34,FALSE,FALSE,FALSE,656,4.16,none,31-05-2022
+PRD-00072,Aravind Smartphone Classic,Electronics,Smartphone,1.35,FALSE,134.4,106.3,137.2,161990.31,TRUE,FALSE,FALSE,369,3.43,premium,21-05-2021
+PRD-00715,Aravind Motor Assembly 2024,Industrial,Motor Assembly,2448.99,FALSE,166.8,67.5,131.9,71333.77,FALSE,TRUE,FALSE,178,4.07,bestseller|clearance,12-06-2022
+PRD-00704,Meridian Motor Assembly Max,Industrial,Motor Assembly,3109.44,FALSE,172.4,109.3,77.5,44461.05,FALSE,TRUE,FALSE,674,3.95,fragile-handle|eco|bestseller,09-11-2023
+PRD-00298,Kaveri Bookshelf Max,Furniture,Bookshelf,87.67,FALSE,12.9,113,71.4,91140.61,TRUE,FALSE,FALSE,355,4.47,new,23-12-2022
+PRD-00745,Meridian Novel Lite,Books,Novel,1.57,FALSE,51.5,62.9,68.6,177537.36,FALSE,FALSE,FALSE,822,2.57,fragile-handle|clearance,21-08-2022
+PRD-00759,Meridian Textbook 2024,Books,Textbook,3.53,FALSE,161,75.4,6,115187.75,FALSE,FALSE,FALSE,515,3.15,fragile-handle|bestseller|clearance,03-07-2021
+PRD-00151,Vayu Vacuum Cleaner 2024,Home Appliance,Vacuum Cleaner,27.36,TRUE,166.4,107.9,13.5,30375.89,TRUE,FALSE,FALSE,58,3.21,eco|premium|clearance,16-05-2023
+PRD-00698,Meridian Generator Unit Pro,Industrial,Generator Unit,2796.43,FALSE,122.3,6.7,145.4,33149.96,FALSE,TRUE,FALSE,469,3.98,clearance,22-07-2023
+PRD-00750,Aravind Textbook Pro,Books,Textbook,3.29,FALSE,178.4,91.8,83,57142.57,FALSE,FALSE,FALSE,72,3.8,eco,29-11-2021
+PRD-00503,Kaveri T-Shirt Lite,Apparel,T-Shirt,1.86,FALSE,65.6,23.8,146.9,61398.75,FALSE,FALSE,FALSE,523,3.29,premium,12-09-2022
+PRD-00714,Zenith Generator Unit Pro,Industrial,Generator Unit,1728.39,FALSE,130,102.5,79.7,165158.44,FALSE,TRUE,FALSE,828,3.5,premium|new,26-01-2022
+PRD-00205,Tamira Office Chair Pro,Furniture,Office Chair,111.07,TRUE,119.8,91.7,86.6,141525.89,TRUE,FALSE,FALSE,434,3.85,eco|new|fragile-handle,04-02-2022
+PRD-00184,Nexon Air Purifier Max,Home Appliance,Air Purifier,43.62,FALSE,6.6,6.8,134.1,36351.96,TRUE,FALSE,FALSE,156,2.66,new,15-07-2022
+PRD-00161,Vayu Air Purifier Max,Home Appliance,Air Purifier,44.21,TRUE,60.4,79.5,87.9,11000.31,TRUE,FALSE,FALSE,63,4.29,bestseller|eco,02-03-2023
+PRD-00792,Zenith Textbook,Books,Textbook,0.62,TRUE,106.5,85.6,112.7,81407.75,FALSE,FALSE,FALSE,686,4.44,clearance,28-03-2022
+PRD-00800,Aravind Comic Set Lite,Books,Comic Set,3.57,FALSE,25.6,46.9,92,64314.41,TRUE,FALSE,FALSE,804,4.49,clearance|premium|fragile-handle,15-09-2021
+PRD-00129,Zenith Microwave,Home Appliance,Microwave,22.81,TRUE,24.3,57.9,129.2,77456.29,TRUE,FALSE,FALSE,554,4.47,clearance,15-06-2023
+PRD-00772,Vayu Novel Lite,Books,Novel,1.02,FALSE,139.9,71.7,135.7,156972.72,FALSE,FALSE,FALSE,542,4.59,new|premium,08-04-2021
+PRD-00818,Nexon Textbook Max,Books,Textbook,3.81,FALSE,12.4,66,25.3,125283.59,TRUE,FALSE,FALSE,303,3.21,new|bestseller,07-11-2021
+PRD-00178,Nexon Vacuum Cleaner Max,Home Appliance,Vacuum Cleaner,21.68,FALSE,100.8,10.4,69.4,76191.04,FALSE,FALSE,FALSE,231,2.94,none,23-12-2020
+PRD-00643,Vayu Generator Unit Lite,Industrial,Generator Unit,4147.12,FALSE,67.6,35.2,18,47407.55,TRUE,TRUE,FALSE,607,4.43,clearance|new|bestseller,06-07-2022
+PRD-00799,UrbanCraft Textbook 2024,Books,Textbook,2,TRUE,126.5,50.9,119.2,48073.3,FALSE,FALSE,FALSE,377,4.32,eco|premium|bestseller,23-04-2022
+PRD-00232,Meridian Recliner Lite,Furniture,Recliner,88.93,FALSE,95.1,67.80000000000001,70.4,64250.23,FALSE,FALSE,FALSE,398,4.86,bestseller|eco|fragile-handle,08-10-2020
+PRD-00062,Tamira Smartphone Lite,Electronics,Smartphone,1.06,TRUE,153.4,78.9,24.3,41135.54,TRUE,FALSE,FALSE,471,3.81,clearance|premium,22-10-2021
+PRD-00736,Zenith Motor Assembly Max,Industrial,Motor Assembly,3599.31,TRUE,45.1,21.2,30,89600.45,FALSE,TRUE,FALSE,126,3.18,premium|clearance,18-02-2023
+PRD-00563,Meridian Insulin Pack,Pharma,Insulin Pack,1.98,TRUE,70.8,15.5,132.5,73770.69,TRUE,TRUE,TRUE,386,3.44,none,12-03-2021
+PRD-00435,Nexon T-Shirt,Apparel,T-Shirt,0.34,TRUE,58.3,30.1,3.8,148319.93,FALSE,FALSE,FALSE,180,4.1,clearance|new,20-06-2023
+PRD-00541,Zenith Medical Kit,Pharma,Medical Kit,1.61,FALSE,67.4,52.7,87.3,157207.42,TRUE,TRUE,FALSE,257,3.97,new,26-10-2023
+PRD-00376,UrbanCraft Dry Fruits Pro,Groceries,Dry Fruits,16.24,FALSE,169.9,117.2,118.2,164708.37,FALSE,FALSE,FALSE,831,4.24,new|fragile-handle,31-07-2022
+PRD-00384,Tamira Rice Bag 2024,Groceries,Rice Bag,7.11,TRUE,53.6,7.4,125.1,99212.87,FALSE,FALSE,FALSE,119,4.66,none,05-12-2022
+PRD-00530,UrbanCraft Jacket Pro,Apparel,Jacket,0.47,FALSE,102,64,69.4,132347.34,FALSE,FALSE,FALSE,212,3.39,bestseller,14-08-2021
+PRD-00320,UrbanCraft Spice Pack Max,Groceries,Spice Pack,12.63,TRUE,131.8,68.5,30.9,156090.68,FALSE,FALSE,FALSE,291,3.66,new|eco,05-09-2022
+PRD-00710,Aravind Generator Unit,Industrial,Generator Unit,2984.01,FALSE,114.7,97.3,45.9,17309.54,FALSE,TRUE,FALSE,362,2.84,clearance,10-03-2023
+PRD-00550,Meridian Medical Kit Pro,Pharma,Medical Kit,0.22,FALSE,159.4,48.2,16.8,6302.31,TRUE,TRUE,TRUE,13,3.68,clearance,14-05-2022
+PRD-00234,Nexon Bookshelf 2024,Furniture,Bookshelf,52.61,FALSE,21.8,37.9,102.4,124163.47,FALSE,FALSE,FALSE,186,2.52,fragile-handle|clearance|premium,11-02-2021
+PRD-00186,UrbanCraft Vacuum Cleaner Pro,Home Appliance,Vacuum Cleaner,21.18,FALSE,14.9,57.8,21.3,105497.08,TRUE,FALSE,FALSE,657,3.58,premium,14-04-2023
+PRD-00295,Aravind Recliner Pro,Furniture,Recliner,85.45,FALSE,95.1,67.80000000000001,70.4,17846.91,FALSE,FALSE,FALSE,771,4.27,new,28-11-2020
+PRD-00763,Zenith Textbook Pro,Books,Textbook,0.46,FALSE,135.6,110.9,146.5,84630.15,FALSE,FALSE,FALSE,491,3.21,premium|new,11-06-2021
+PRD-00627,Vayu Insulin Pack Max,Pharma,Insulin Pack,3.13,FALSE,127.8,23.8,26.4,141505.84,FALSE,TRUE,TRUE,93,4.47,new|eco,06-11-2021
+PRD-00070,Vayu Smartphone,Electronics,Smartphone,2.37,TRUE,169,93.6,28.3,18200.71,FALSE,FALSE,FALSE,27,4,none,21-11-2020
+PRD-00407,Tamira Cooking Oil 2024,Groceries,Cooking Oil,17.71,TRUE,101.4,112.8,6.9,7838.34,FALSE,FALSE,FALSE,471,3,none,12-10-2023
+PRD-00360,Meridian Spice Pack 2024,Groceries,Spice Pack,14.94,TRUE,113.5,55.9,75.8,115853.13,FALSE,FALSE,FALSE,869,2.51,premium|fragile-handle|new,28-08-2023
+PRD-00093,UrbanCraft Smartwatch Max,Electronics,Smartwatch,0.79,FALSE,82.8,97.3,104.3,61170.72,TRUE,FALSE,FALSE,36,4.12,fragile-handle|bestseller,15-05-2021
+PRD-00356,Tamira Cooking Oil Lite,Groceries,Cooking Oil,5.63,TRUE,133.6,97,89.3,26460.97,FALSE,FALSE,FALSE,271,3.11,clearance|premium,30-04-2021
+PRD-00114,Kaveri Vacuum Cleaner Pro,Home Appliance,Vacuum Cleaner,4.31,FALSE,38.7,33.8,2.7,99637.8,FALSE,FALSE,FALSE,778,3.11,clearance|bestseller,24-01-2021
+PRD-00296,Vayu Bookshelf Max,Furniture,Bookshelf,113.03,FALSE,85.1,112.5,132.4,21960.69,TRUE,FALSE,FALSE,672,4.77,none,15-01-2021
+PRD-00743,Vayu Comic Set Classic,Books,Comic Set,3.53,FALSE,140.9,60.9,24.8,148331.23,FALSE,FALSE,FALSE,309,2.98,fragile-handle|eco|new,15-07-2021
+PRD-00327,Meridian Cooking Oil,Groceries,Cooking Oil,4.3,TRUE,43.7,78.6,140.6,24079.72,FALSE,FALSE,FALSE,170,4.86,fragile-handle|bestseller,08-10-2021
+PRD-00181,Zenith Air Purifier 2024,Home Appliance,Air Purifier,6.01,FALSE,123.8,73.2,106.5,53295.14,FALSE,FALSE,FALSE,470,4.67,none,09-03-2022
+PRD-00765,Meridian Textbook Classic,Books,Textbook,2.03,TRUE,133.8,35.9,112.8,4823.35,FALSE,FALSE,FALSE,237,4.06,none,13-05-2021
+PRD-00088,UrbanCraft Smartwatch Max,Electronics,Smartwatch,0.88,TRUE,152.2,45.2,124.5,30862.96,TRUE,FALSE,FALSE,524,4.24,clearance|premium|new,29-11-2021
+PRD-00829,Vayu Comic Set,Books,Comic Set,3.86,FALSE,132.6,11.3,14.2,63196.5,FALSE,FALSE,FALSE,137,2.52,eco,22-05-2023
+PRD-00682,Aravind Motor Assembly 2024,Industrial,Motor Assembly,672.98,TRUE,80,75.7,79.8,59765.9,FALSE,TRUE,FALSE,527,4.83,fragile-handle|new,01-05-2023
+PRD-00618,Vayu Insulin Pack Max,Pharma,Insulin Pack,1,FALSE,11.9,116.2,97.3,19149.35,FALSE,TRUE,TRUE,61,3.2,fragile-handle,16-11-2023
+PRD-00424,Tamira Saree Max,Apparel,Saree,1.42,TRUE,54.6,56.1,128.8,151565.24,FALSE,FALSE,FALSE,10,3.6,clearance|bestseller|eco,24-03-2021
+PRD-00484,Meridian Jacket 2024,Apparel,Jacket,0.54,FALSE,49.9,112.1,119.3,38083.91,TRUE,FALSE,FALSE,386,4.83,bestseller|clearance|premium,25-11-2020
+PRD-00570,Tamira Medical Kit Pro,Pharma,Medical Kit,3.3,FALSE,147.2,18.8,123.6,176354.38,TRUE,TRUE,TRUE,440,2.59,bestseller|clearance|eco,07-08-2021
+PRD-00578,Aravind Medical Kit 2024,Pharma,Medical Kit,1.52,FALSE,108.6,49.1,131.2,167291.38,TRUE,TRUE,FALSE,440,3.64,premium|fragile-handle|clearance,01-07-2021
+PRD-00047,Zenith Tablet,Electronics,Tablet,0.63,TRUE,58.3,110.6,21.2,179809.74,FALSE,FALSE,FALSE,89,2.61,premium,10-12-2022
+PRD-00149,Aravind Microwave Classic,Home Appliance,Microwave,27,FALSE,5.6,70,129.3,23936.69,FALSE,FALSE,FALSE,357,2.76,none,29-06-2023
+PRD-00737,UrbanCraft Motor Assembly Max,Industrial,Motor Assembly,3772.31,TRUE,28.3,30.8,135.1,104404.08,FALSE,TRUE,FALSE,197,3.23,clearance|bestseller,13-07-2021
+PRD-00596,Meridian Medical Kit 2024,Pharma,Medical Kit,2.71,FALSE,144.8,97.9,97.1,174838.7,TRUE,TRUE,TRUE,552,3.33,premium|new,14-12-2020
+PRD-00686,Vayu Steel Coil Pro,Industrial,Steel Coil,3003.8,TRUE,136,110,126.5,7768.28,FALSE,TRUE,FALSE,814,4.98,new,01-11-2021
+PRD-00786,Aravind Novel,Books,Novel,2.46,FALSE,16.8,48.2,77.1,134169.14,FALSE,FALSE,FALSE,226,4.79,eco,14-12-2021
+PRD-00222,Tamira Recliner Lite,Furniture,Recliner,104.66,FALSE,137.3,27.7,29.3,49417.12,FALSE,FALSE,FALSE,43,4.5,eco|clearance|fragile-handle,28-02-2022
+PRD-00675,Aravind Generator Unit Max,Industrial,Generator Unit,3387.52,FALSE,44.2,104.3,149.8,54432.19,TRUE,TRUE,FALSE,20,2.97,bestseller,05-05-2021
+PRD-00697,Aravind Steel Coil Max,Industrial,Steel Coil,3143.94,TRUE,40.1,23.2,15.1,92569.36,FALSE,TRUE,FALSE,303,3.51,new|premium|clearance,22-05-2022
+PRD-00420,Tamira T-Shirt,Apparel,T-Shirt,0.42,TRUE,90.2,31,15.4,180713.58,TRUE,FALSE,FALSE,0,4.58,none,11-02-2023
+PRD-00209,Meridian Office Chair Lite,Furniture,Office Chair,30.66,TRUE,32.9,31.8,31.3,45467.62,TRUE,FALSE,FALSE,826,4.92,clearance,05-12-2020
+PRD-00119,Nexon Air Purifier Max,Home Appliance,Air Purifier,14,TRUE,56.6,18.4,99.5,144566.61,TRUE,FALSE,FALSE,7,4.55,bestseller,09-01-2022
+PRD-00292,UrbanCraft Bookshelf Max,Furniture,Bookshelf,88.7,FALSE,28.9,49.1,98.4,154697.5,TRUE,FALSE,FALSE,90,3.13,eco|premium,01-07-2021
+PRD-00218,Zenith Recliner Classic,Furniture,Recliner,56.25,TRUE,47.9,14.3,98,153095.14,FALSE,FALSE,FALSE,248,3.8,none,14-01-2021
+PRD-00810,Meridian Comic Set Max,Books,Comic Set,2.91,FALSE,157.2,63.7,49.9,34722.03,TRUE,FALSE,FALSE,854,2.9,clearance|bestseller|fragile-handle,05-10-2021
+PRD-00370,Aravind Cooking Oil 2024,Groceries,Cooking Oil,1.74,TRUE,176.7,88.7,103.9,34069,FALSE,FALSE,FALSE,67,3.7,clearance|new|eco,19-05-2023
+PRD-00661,UrbanCraft Steel Coil Max,Industrial,Steel Coil,2896.04,TRUE,84.4,77.8,117.3,69832.88,FALSE,TRUE,FALSE,35,4.49,premium|new,03-09-2023
+PRD-00676,Nexon Motor Assembly Lite,Industrial,Motor Assembly,2413.3149999999996,FALSE,106,67.5,81.6,143278.4,TRUE,TRUE,FALSE,80,2.79,none,27-01-2023
+PRD-00408,UrbanCraft Cooking Oil Classic,Groceries,Cooking Oil,10.9,TRUE,64.6,92,80,166969.73,FALSE,FALSE,FALSE,428,2.7,bestseller|clearance|premium,16-01-2021
+PRD-00751,Meridian Textbook Pro,Books,Textbook,0.65,FALSE,36.1,25.6,109.6,42906.32,FALSE,FALSE,FALSE,659,3.58,fragile-handle|new,05-10-2022
+PRD-00648,Vayu Generator Unit,Industrial,Generator Unit,1053.48,FALSE,82.4,67.1,79.7,3435.48,FALSE,TRUE,FALSE,639,3.95,bestseller|fragile-handle,17-09-2021
+PRD-00037,Vayu Smartwatch Classic,Electronics,Smartwatch,0.89,FALSE,58.6,25.7,97.2,85137.24,TRUE,FALSE,FALSE,543,4.21,none,23-02-2022
+PRD-00220,Meridian Study Table Pro,Furniture,Study Table,83.67,TRUE,129.3,93.6,149,129472.77,FALSE,FALSE,FALSE,206,4.7,none,17-04-2023
+PRD-00273,Kaveri Bookshelf Pro,Furniture,Bookshelf,37.55,TRUE,37.1,28.8,10.9,112170.55,FALSE,FALSE,FALSE,262,3.44,none,13-10-2022
+PRD-00703,Aravind Steel Coil Lite,Industrial,Steel Coil,2469.69,FALSE,93.1,97.8,98.9,43428.46,FALSE,TRUE,FALSE,415,4.26,fragile-handle|eco|bestseller,12-03-2023
+PRD-00790,Aravind Novel Pro,Books,Novel,3.21,TRUE,73.9,88.5,38.6,157802.06,FALSE,FALSE,FALSE,598,4.89,none,09-02-2022
+PRD-00359,Meridian Dry Fruits Pro,Groceries,Dry Fruits,21.92,TRUE,128.3,19.3,12.3,134043.91,FALSE,FALSE,FALSE,443,3.04,eco,03-07-2021
+PRD-00368,Zenith Dry Fruits Pro,Groceries,Dry Fruits,11.48,TRUE,14.8,11.8,122.3,141201.53,FALSE,FALSE,FALSE,78,2.53,eco,07-10-2022
+PRD-00112,Vayu Headphones Max,Electronics,Headphones,2.47,TRUE,136.1,35.2,8.6,187094.04,TRUE,FALSE,FALSE,793,3.07,fragile-handle,05-03-2021
+PRD-00314,Kaveri Spice Pack,Groceries,Spice Pack,7.43,TRUE,178.4,84.3,105.7,26734.27,FALSE,FALSE,FALSE,298,3.51,clearance,25-10-2021
+PRD-00557,Vayu Vaccine Box Max,Pharma,Vaccine Box,0.75,FALSE,110.7,20.5,148.5,158323.11,TRUE,TRUE,TRUE,265,3.89,fragile-handle,26-03-2022
+PRD-00556,Zenith Insulin Pack Lite,Pharma,Insulin Pack,4.54,FALSE,13.2,115.7,107.6,140569.35,TRUE,TRUE,FALSE,801,4.71,clearance,05-06-2022
+PRD-00026,Aravind Smartphone Pro,Electronics,Smartphone,2.8,FALSE,66.5,114.1,120.4,145468.41,FALSE,FALSE,FALSE,132,2.82,fragile-handle|bestseller,18-05-2022
+PRD-00562,Zenith Vaccine Box Max,Pharma,Vaccine Box,3.37,FALSE,72.8,72.9,148.6,80243.18,FALSE,TRUE,TRUE,857,3.34,premium,27-07-2022
+PRD-00598,Nexon Insulin Pack Pro,Pharma,Insulin Pack,1.51,FALSE,178.9,40.1,81.1,33324.45,FALSE,TRUE,TRUE,348,2.82,bestseller|new,21-11-2020
+PRD-00110,Aravind Laptop Max,Electronics,Laptop,2.96,FALSE,76,55.2,59.4,46174.14,TRUE,FALSE,FALSE,384,4.44,none,04-08-2023
+PRD-00533,Vayu T-Shirt Max,Apparel,T-Shirt,1.36,FALSE,58.1,117.2,69.8,151650.44,TRUE,FALSE,FALSE,171,3.78,fragile-handle|eco,03-05-2022
+PRD-00629,UrbanCraft Medical Kit 2024,Pharma,Medical Kit,0.8,FALSE,100.2,27.9,51.8,11174.94,TRUE,TRUE,TRUE,593,3.68,new,19-03-2022
+PRD-00386,Meridian Dry Fruits Classic,Groceries,Dry Fruits,16.49,TRUE,35.8,8.5,45.3,21620.4,FALSE,FALSE,FALSE,489,3.89,fragile-handle,30-03-2021
+PRD-00416,Zenith Spice Pack Classic,Groceries,Spice Pack,24.02,TRUE,125.4,96.2,74,142226.68,TRUE,FALSE,FALSE,488,4.89,premium,23-09-2020
+PRD-00788,Vayu Comic Set Classic,Books,Comic Set,0.81,FALSE,77,118.7,95.9,42802.79,FALSE,FALSE,FALSE,330,2.82,eco|premium|clearance,11-05-2021
+PRD-00022,Aravind Smartwatch Pro,Electronics,Smartwatch,2.93,TRUE,155.7,101.5,43.4,103706.55,TRUE,FALSE,FALSE,411,3.31,bestseller|clearance|new,08-02-2023
+PRD-00696,Nexon Steel Coil Lite,Industrial,Steel Coil,2971.3,FALSE,36.5,88.5,141,167115.2,TRUE,TRUE,FALSE,56,3.51,fragile-handle|eco|new,13-05-2022
+PRD-00551,Nexon Medical Kit,Pharma,Medical Kit,4.11,TRUE,137.4,78.3,143.3,49013.27,FALSE,TRUE,TRUE,61,2.97,new|clearance,03-10-2023
+PRD-00769,Nexon Textbook Pro,Books,Textbook,0.6,FALSE,26.4,47.2,78.5,40087.67,FALSE,FALSE,FALSE,319,3.89,premium|eco,20-12-2021
+PRD-00447,Tamira T-Shirt,Apparel,T-Shirt,1.33,FALSE,122.2,28.9,74.4,167200.09,TRUE,FALSE,FALSE,179,3.73,fragile-handle|bestseller,17-11-2022
+PRD-00423,Vayu Jacket Max,Apparel,Jacket,0.37,FALSE,102.1,112.4,45.5,65097.43,TRUE,FALSE,FALSE,574,4.08,bestseller|premium,26-03-2021
+PRD-00013,Nexon Headphones Max,Electronics,Headphones,1.72,FALSE,148.3,66.1,143.2,12455.94,TRUE,FALSE,FALSE,0,3.67,eco|premium|bestseller,10-10-2021
+PRD-00363,Vayu Cooking Oil Classic,Groceries,Cooking Oil,4.59,FALSE,47.2,43.3,133.2,27012.62,TRUE,FALSE,FALSE,163,4.68,eco|new|premium,26-07-2021
+PRD-00185,Aravind Microwave 2024,Home Appliance,Microwave,15.43,TRUE,115.5,32.7,90.2,19561,TRUE,FALSE,FALSE,205,3.42,none,18-09-2021
+PRD-00287,Aravind Bookshelf,Furniture,Bookshelf,70.66,FALSE,157,28.2,106.4,70216.3,TRUE,FALSE,FALSE,43,3.97,premium|clearance,30-01-2021
+PRD-00480,Zenith Running Shoes 2024,Apparel,Running Shoes,0.56,FALSE,50.6,18.1,27.7,73432.19,FALSE,FALSE,FALSE,726,3.27,premium|clearance|eco,12-11-2021
+PRD-00671,Zenith Motor Assembly Pro,Industrial,Motor Assembly,810.2,FALSE,160.2,68.6,123.5,4253.03,TRUE,TRUE,FALSE,554,3.8,new|fragile-handle,23-04-2021
+PRD-00498,Aravind Jacket Pro,Apparel,Jacket,0.88,FALSE,139.2,101,59.2,57880.12,FALSE,FALSE,FALSE,677,3.01,fragile-handle|bestseller,21-03-2022
+PRD-00195,Kaveri Microwave Pro,Home Appliance,Microwave,17.71,FALSE,102,55,68.6,100976.57,FALSE,FALSE,FALSE,266,2.8,fragile-handle|eco|new,22-06-2021
+PRD-00450,Tamira Jacket 2024,Apparel,Jacket,0.76,FALSE,94.2,38.4,91.4,5311.82,TRUE,FALSE,FALSE,224,4.96,clearance|premium|new,24-01-2021
+PRD-00265,UrbanCraft Study Table Pro,Furniture,Study Table,42.77,FALSE,115,92.5,47.9,3945.93,FALSE,FALSE,FALSE,263,3.97,clearance|premium|bestseller,13-10-2023
+PRD-00213,Nexon Recliner Max,Furniture,Recliner,111.04,FALSE,55.1,101.5,6.9,33643.6,FALSE,FALSE,FALSE,703,4.94,eco|fragile-handle|clearance,22-10-2020
+PRD-00798,UrbanCraft Comic Set Max,Books,Comic Set,3.35,FALSE,146,60.7,123.9,8608.96,TRUE,FALSE,FALSE,101,3.27,fragile-handle,07-10-2020
+PRD-00622,Nexon Medical Kit 2024,Pharma,Medical Kit,1.62,FALSE,21.4,97.2,31,78153.05,TRUE,TRUE,FALSE,93,3.49,premium,30-07-2022
+PRD-00457,Vayu T-Shirt,Apparel,T-Shirt,0.97,TRUE,132.9,90.9,140,56745.51,FALSE,FALSE,FALSE,204,3.68,new|bestseller|clearance,14-04-2022
+PRD-00694,Vayu Steel Coil Classic,Industrial,Steel Coil,4255.96,FALSE,10.8,58.4,46.6,75555.42,TRUE,TRUE,FALSE,593,4.78,new|fragile-handle|clearance,03-03-2022
+PRD-00251,Zenith Bookshelf 2024,Furniture,Bookshelf,41.22,FALSE,152.8,85.2,34.9,50956.9,FALSE,FALSE,FALSE,849,2.71,clearance,22-01-2023
+PRD-00035,Nexon Tablet Classic,Electronics,Tablet,1.83,TRUE,114.9,103.1,53.2,54794.37,TRUE,FALSE,FALSE,369,3.04,none,30-12-2021
+PRD-00692,Tamira Generator Unit Classic,Industrial,Generator Unit,4115.31,TRUE,67.8,103.3,79.7,62849.94,FALSE,TRUE,FALSE,720,4.17,new|bestseller,12-04-2021
+PRD-00472,Nexon T-Shirt Lite,Apparel,T-Shirt,0.79,FALSE,160.5,54.9,48.1,173286.51,TRUE,FALSE,FALSE,165,2.69,fragile-handle|new,23-01-2023
+PRD-00412,Tamira Dry Fruits Max,Groceries,Dry Fruits,9.96,TRUE,132,75.7,24.7,21687.89,FALSE,FALSE,FALSE,809,2.82,none,27-06-2021
+PRD-00196,Aravind Vacuum Cleaner Lite,Home Appliance,Vacuum Cleaner,6.93,TRUE,130.7,102.1,31.7,175579.54,TRUE,FALSE,FALSE,599,3.21,premium|bestseller|new,17-07-2023
+PRD-00436,UrbanCraft Running Shoes 2024,Apparel,Running Shoes,0.94,TRUE,105.1,67.1,46.2,113125.45,TRUE,FALSE,FALSE,133,3.18,fragile-handle|bestseller,01-07-2022
+PRD-00462,Zenith Jacket Max,Apparel,Jacket,1.51,FALSE,79.9,87.5,43.4,85908.53,FALSE,FALSE,FALSE,883,4.87,eco|premium|clearance,30-10-2020
+PRD-00748,Aravind Novel Classic,Books,Novel,1.29,TRUE,41.4,99.2,78,52393.58,TRUE,FALSE,FALSE,329,4.14,clearance|premium,25-11-2021
+PRD-00224,Aravind Office Chair Max,Furniture,Office Chair,47.17,FALSE,134,21.1,86.6,187325.86,FALSE,FALSE,FALSE,172,3.97,bestseller|clearance|premium,29-01-2022
+PRD-00046,Kaveri Headphones Pro,Electronics,Headphones,2.32,TRUE,26.7,107.8,29,94642.48,TRUE,FALSE,FALSE,697,4.77,none,10-02-2021
+PRD-00168,Meridian Microwave,Home Appliance,Microwave,22.44,FALSE,177.9,51.3,45.1,13816.18,TRUE,FALSE,FALSE,410,4.5,fragile-handle,13-11-2020
+PRD-00823,Nexon Textbook,Books,Textbook,1.87,FALSE,43.9,89.6,40.1,123370.73,FALSE,FALSE,FALSE,198,3.12,none,21-06-2023
+PRD-00106,Tamira Tablet Pro,Electronics,Tablet,0.76,FALSE,85.05000000000001,55.099999999999994,55.650000000000006,30915.84,FALSE,FALSE,FALSE,637,2.92,none,04-10-2021
+PRD-00624,UrbanCraft Insulin Pack,Pharma,Insulin Pack,2.2,FALSE,59.5,77.5,119.8,16639.86,TRUE,TRUE,TRUE,124,4.75,none,19-11-2021
+PRD-00340,UrbanCraft Cooking Oil Lite,Groceries,Cooking Oil,5.91,TRUE,13.1,105.9,72.8,142127.4,FALSE,FALSE,FALSE,158,4.66,bestseller,23-11-2020
+PRD-00647,Tamira Generator Unit Max,Industrial,Generator Unit,1576.86,TRUE,77.2,60.2,144,140281.92,FALSE,TRUE,FALSE,344,3.23,new|premium,23-02-2021
+PRD-00575,Tamira Insulin Pack Pro,Pharma,Insulin Pack,2.67,TRUE,58.4,37.7,13.3,38962.65,TRUE,TRUE,FALSE,421,4.31,none,03-05-2022
+PRD-00545,Nexon Medical Kit Lite,Pharma,Medical Kit,2.33,TRUE,137.9,114.1,54.8,111246.61,TRUE,TRUE,FALSE,602,4.45,bestseller|clearance,21-06-2022
+PRD-00256,Kaveri Office Chair Classic,Furniture,Office Chair,106.46,FALSE,57.6,72.3,147.9,162951.12,FALSE,FALSE,FALSE,358,2.66,premium|clearance|eco,03-12-2022
+PRD-00628,UrbanCraft Insulin Pack 2024,Pharma,Insulin Pack,2.29,FALSE,38.1,19.5,38.4,134976.28,TRUE,TRUE,TRUE,301,4.67,bestseller,02-04-2023
+PRD-00778,UrbanCraft Novel,Books,Novel,2.68,FALSE,69.5,96.6,113.2,130259.81,FALSE,FALSE,FALSE,516,3.8,none,28-10-2020
+PRD-00822,Zenith Novel 2024,Books,Novel,0.57,FALSE,169,32,3.3,164687.03,FALSE,FALSE,FALSE,576,3.37,premium|eco|clearance,02-01-2021
+PRD-00147,Tamira Vacuum Cleaner Lite,Home Appliance,Vacuum Cleaner,25.31,FALSE,27.8,26.9,4,111416.55,FALSE,FALSE,FALSE,0,3.58,bestseller,27-11-2022
+PRD-00076,Kaveri Smartwatch Classic,Electronics,Smartwatch,1.44,TRUE,144.8,57.8,105.7,6170.96,TRUE,FALSE,FALSE,871,2.82,eco|new|fragile-handle,25-06-2023
+PRD-00473,Aravind T-Shirt Classic,Apparel,T-Shirt,1.12,TRUE,26.6,41.9,111.8,31969.13,FALSE,FALSE,FALSE,738,3.04,none,03-09-2021
+PRD-00090,Tamira Laptop Classic,Electronics,Laptop,2.32,FALSE,88.2,45.1,119.95,95874.14,TRUE,FALSE,FALSE,365,4.89,eco|premium|bestseller,21-03-2023
+PRD-00038,Nexon Headphones,Electronics,Headphones,2.41,FALSE,30.7,5.4,138.6,22066.79,TRUE,FALSE,FALSE,731,3.93,eco|premium|fragile-handle,27-12-2022
+PRD-00717,Tamira Generator Unit Lite,Industrial,Generator Unit,839.67,FALSE,47.9,47.5,4.2,63189.86,TRUE,TRUE,FALSE,699,3.48,fragile-handle,21-11-2020
+PRD-00827,Tamira Novel Pro,Books,Novel,1.12,FALSE,60.5,54.2,59,135585.09,FALSE,FALSE,FALSE,619,2.84,premium|fragile-handle,12-10-2022
+PRD-00602,Kaveri Vaccine Box Pro,Pharma,Vaccine Box,1.22,FALSE,15.7,108.2,25.3,54877.91,TRUE,TRUE,TRUE,768,2.55,new,09-05-2021
+PRD-00312,UrbanCraft Cooking Oil 2024,Groceries,Cooking Oil,12.35,TRUE,105.9,68.1,84.65,2733.3,TRUE,FALSE,FALSE,522,4.2,eco|premium,02-07-2021
+PRD-00346,Nexon Spice Pack Pro,Groceries,Spice Pack,13.29,FALSE,23.4,39.3,57,3037.55,TRUE,FALSE,FALSE,281,4.38,new|clearance,10-05-2023
+PRD-00281,Nexon Office Chair Pro,Furniture,Office Chair,93.865,FALSE,84.1,56,69.9,91325.86,FALSE,FALSE,FALSE,605,3.98,none,25-02-2023
+PRD-00126,Kaveri Vacuum Cleaner Max,Home Appliance,Vacuum Cleaner,14.75,FALSE,50.4,111.1,34.7,170864.62,TRUE,FALSE,FALSE,832,3.9,bestseller|clearance|premium,06-04-2021
+PRD-00194,Vayu Microwave Max,Home Appliance,Microwave,7.64,TRUE,59.8,17.8,94.9,131854.83,FALSE,FALSE,FALSE,888,3.27,fragile-handle|premium|clearance,21-07-2022
+PRD-00261,Vayu Recliner Lite,Furniture,Recliner,88.93,FALSE,95.1,67.80000000000001,70.4,144014.96,FALSE,FALSE,FALSE,234,2.56,bestseller|eco|new,27-04-2023
+PRD-00001,Meridian Smartphone,Electronics,Smartphone,0.66,TRUE,98.4,65.8,110.8,146371.36,TRUE,FALSE,FALSE,19,3.06,bestseller|premium,07-02-2021
+PRD-00529,Kaveri Jacket Max,Apparel,Jacket,0.46,FALSE,59,58.8,104.6,69499.36,FALSE,FALSE,FALSE,688,4.99,bestseller|eco|new,09-04-2023
+PRD-00612,UrbanCraft Medical Kit 2024,Pharma,Medical Kit,1.52,FALSE,87.2,115.8,14,187550.8,TRUE,TRUE,FALSE,0,3.74,none,18-08-2021
+PRD-00481,Zenith T-Shirt 2024,Apparel,T-Shirt,1.28,FALSE,34.9,10.7,124.8,43678.53,TRUE,FALSE,FALSE,411,3.15,premium|eco|fragile-handle,29-03-2021
+PRD-00041,Kaveri Smartphone 2024,Electronics,Smartphone,1.78,FALSE,47.3,13.1,71.8,140802.62,FALSE,FALSE,FALSE,175,3.74,fragile-handle|premium|eco,29-05-2023
+PRD-00098,Kaveri Smartwatch Pro,Electronics,Smartwatch,2.28,FALSE,70.5,90.3,124.1,143776.23,FALSE,FALSE,FALSE,702,2.76,fragile-handle|clearance,16-08-2021
+PRD-00658,Tamira Steel Coil Pro,Industrial,Steel Coil,1123.46,FALSE,120.2,54.4,137,72656.28,FALSE,TRUE,FALSE,516,4.07,premium|clearance|new,29-11-2022
+PRD-00325,Tamira Cooking Oil 2024,Groceries,Cooking Oil,10.76,TRUE,107,70.8,4.1,158546.82,FALSE,FALSE,FALSE,896,3.19,premium|clearance,13-04-2023
+PRD-00574,Vayu Medical Kit Max,Pharma,Medical Kit,4.55,FALSE,115.6,28.1,134.7,180052.97,TRUE,TRUE,FALSE,37,4.41,bestseller,18-03-2023
+PRD-00010,Tamira Laptop Lite,Electronics,Laptop,2.87,FALSE,122.5,42,137.3,90694.89,TRUE,FALSE,FALSE,799,4.75,bestseller|new,14-11-2021
+PRD-00217,Aravind Study Table Pro,Furniture,Study Table,103.99,FALSE,159.7,96.7,36.7,140418.41,TRUE,FALSE,FALSE,730,4.26,none,08-07-2021
+PRD-00398,Kaveri Cooking Oil Lite,Groceries,Cooking Oil,4.23,FALSE,29.6,50.6,48,160476.28,FALSE,FALSE,FALSE,660,4.2,none,22-06-2023
+PRD-00811,Vayu Comic Set,Books,Comic Set,3.12,FALSE,136.8,91.2,7.9,17425.42,TRUE,FALSE,FALSE,66,4.7,none,18-05-2022
+PRD-00452,Meridian Saree 2024,Apparel,Saree,0.86,FALSE,122.1,46.1,143.1,158686.07,FALSE,FALSE,FALSE,691,4.59,clearance|premium|eco,12-04-2021
+PRD-00252,Aravind Bookshelf Pro,Furniture,Bookshelf,105.32,FALSE,77.6,110.4,51.2,166992.54,TRUE,FALSE,FALSE,121,2.58,new|clearance,24-02-2022
+PRD-00542,Nexon Vaccine Box Max,Pharma,Vaccine Box,1.75,FALSE,90.1,43.4,76.2,62525.86,TRUE,TRUE,TRUE,435,3.6,bestseller|premium|eco,01-07-2021
+PRD-00555,Nexon Medical Kit,Pharma,Medical Kit,2.58,TRUE,108.6,56.9,74.1,152374.26,TRUE,TRUE,TRUE,532,3.28,eco,28-09-2021
+PRD-00358,Kaveri Dry Fruits Pro,Groceries,Dry Fruits,6.59,TRUE,108.1,65.9,75,43475.39,FALSE,FALSE,FALSE,701,2.72,eco|clearance|fragile-handle,22-12-2021
+PRD-00711,Kaveri Generator Unit Pro,Industrial,Generator Unit,697.09,FALSE,48.7,110,14.2,71983.39,FALSE,TRUE,FALSE,369,3.1,fragile-handle|eco,21-02-2023
+PRD-00479,Tamira Running Shoes,Apparel,Running Shoes,0.46,FALSE,97.2,31.9,129.7,28464.06,FALSE,FALSE,FALSE,248,2.78,premium,02-06-2021
+PRD-00645,Zenith Steel Coil Classic,Industrial,Steel Coil,2660.33,FALSE,10.6,101.6,100.8,19707.84,TRUE,TRUE,FALSE,599,4.35,premium|eco|bestseller,16-06-2021
+PRD-00834,Vayu Novel,Books,Novel,2.31,FALSE,16.1,55.6,96,139792.84,FALSE,FALSE,FALSE,222,2.81,bestseller,26-11-2020
+PRD-00053,Nexon Tablet Classic,Electronics,Tablet,0.89,FALSE,168.9,37.5,128.3,154062.83,TRUE,FALSE,FALSE,74,4.35,bestseller|new|clearance,02-08-2021
+PRD-00690,Kaveri Generator Unit Max,Industrial,Generator Unit,3867.69,TRUE,150.3,10,21.7,150046.64,TRUE,TRUE,FALSE,683,4.61,premium|fragile-handle,06-02-2022
+PRD-00378,Kaveri Rice Bag Max,Groceries,Rice Bag,17.18,TRUE,33.5,34.8,89.4,57790.04,FALSE,FALSE,FALSE,18,3.76,premium,01-12-2021
+PRD-00348,Meridian Cooking Oil Classic,Groceries,Cooking Oil,3.53,TRUE,134.1,39,115.8,154211.27,FALSE,FALSE,FALSE,684,4.73,bestseller,17-08-2021
+PRD-00309,UrbanCraft Bookshelf 2024,Furniture,Bookshelf,112.5,FALSE,69.3,96,16.4,96999.14,FALSE,FALSE,FALSE,846,3.24,new|eco,21-01-2023
+PRD-00369,Tamira Cooking Oil 2024,Groceries,Cooking Oil,23.24,TRUE,43.6,15.5,94.7,42895.51,FALSE,FALSE,FALSE,522,2.99,none,16-11-2023
+PRD-00600,Aravind Insulin Pack Pro,Pharma,Insulin Pack,4.8,FALSE,83.5,35.3,95.3,182373.86,TRUE,TRUE,FALSE,429,4.65,clearance|premium|fragile-handle,18-03-2023
+PRD-00493,Meridian Jacket,Apparel,Jacket,1.13,FALSE,50.5,19,13.1,175928,TRUE,FALSE,FALSE,560,4,premium|fragile-handle|clearance,27-07-2021
+PRD-00588,Kaveri Medical Kit Classic,Pharma,Medical Kit,4.2,TRUE,73.3,113,113.4,162248.05,TRUE,TRUE,FALSE,368,4.65,fragile-handle|bestseller,17-05-2022
+PRD-00172,Meridian Vacuum Cleaner Pro,Home Appliance,Vacuum Cleaner,26.47,FALSE,96.3,67.4,37.4,25850.9,FALSE,FALSE,FALSE,681,4.64,premium,25-07-2023
+PRD-00776,Meridian Textbook,Books,Textbook,2.86,TRUE,84.9,91.7,89.3,79640.41,FALSE,FALSE,FALSE,65,4.74,none,28-01-2023
+PRD-00383,Kaveri Cooking Oil Lite,Groceries,Cooking Oil,6.98,TRUE,144.3,52.6,24,57435.8,FALSE,FALSE,FALSE,113,4.59,premium|new|clearance,21-06-2022
+PRD-00345,UrbanCraft Dry Fruits,Groceries,Dry Fruits,23.29,TRUE,156.5,75.1,75,170103.56,FALSE,FALSE,FALSE,484,2.73,premium|clearance|eco,16-05-2023
+PRD-00565,Meridian Vaccine Box,Pharma,Vaccine Box,3.71,FALSE,90.1,43.4,76.2,146353.74,TRUE,TRUE,TRUE,740,4.14,bestseller,17-05-2021
+PRD-00069,Meridian Laptop Max,Electronics,Laptop,0.55,TRUE,22.8,95.8,137.8,68078.74,FALSE,FALSE,FALSE,738,4.79,premium|new,13-03-2023
+PRD-00040,Tamira Headphones Lite,Electronics,Headphones,2.1849999999999996,FALSE,86.6,55.35,95.45,91318.57,FALSE,FALSE,FALSE,137,4.55,new|bestseller|premium,18-01-2022
+PRD-00266,Zenith Recliner Classic,Furniture,Recliner,66.13,FALSE,38,104.4,21.6,58196.87,FALSE,FALSE,FALSE,222,3.74,none,18-05-2021
+PRD-00231,Meridian Bookshelf Max,Furniture,Bookshelf,65.95,TRUE,12.4,7.2,8.1,154100.05,TRUE,FALSE,FALSE,788,3.98,none,10-09-2022
+PRD-00802,Tamira Comic Set Pro,Books,Comic Set,0.65,FALSE,136.2,40.4,49,161967.78,TRUE,FALSE,FALSE,549,4.82,none,09-05-2023
+PRD-00024,Meridian Tablet Classic,Electronics,Tablet,0.36,TRUE,26.8,35,68.4,100960.01,TRUE,FALSE,FALSE,614,4.54,none,21-01-2023
