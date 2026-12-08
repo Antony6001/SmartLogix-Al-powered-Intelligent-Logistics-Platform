@@ -1,0 +1,13 @@
+path: C:\Users\DELL\OneDrive\Desktop\smartlogix_AI\Data\notebooks
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: healthy
+  1: broken_propeller
+  2: motor_damage
+  3: frame_crack
+  4: battery_damage
+  5: landing_gear_damage
+  6: camera_damage
